@@ -1,0 +1,19 @@
+# 忽略庞大的中间训练 checkpoints 和优化器状态
+checkpoints_v3/
+output_baseline/grpo_checkpoints/
+output_advanced/grpo_checkpoints/
+**/optimizer.pt
+**/rng_state.pth
+**/scheduler.pt
+**/training_args.bin
+
+# 忽略大体积词表缓存（保留轻量级的 adapter_model.safetensors 3.8MB 即可）
+**/tokenizer.json
+**/vocab.json
+**/merges.txt
+
+# 忽略 Python 与 Jupyter 缓存
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+*.log

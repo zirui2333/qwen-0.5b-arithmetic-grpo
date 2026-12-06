@@ -1,0 +1,1801 @@
+id,expression,difficulty,answer
+train_0000,33 * 50 - 83,hard,1567
+train_0001,54 + 5 * 9,medium,99
+train_0002,66 - 41,easy,25
+train_0003,69 + 92,easy,161
+train_0004,40 - 36,easy,4
+train_0005,76 * 92 - 36,hard,6956
+train_0006,81 - 80,easy,1
+train_0007,47 * 4,medium,188
+train_0008,16 + 37,easy,53
+train_0009,36 + 88,easy,124
+train_0010,85 - 22,easy,63
+train_0011,50 * 2,medium,100
+train_0012,19 * 7,medium,133
+train_0013,23 + 82,easy,105
+train_0014,13 + 7 * 8,medium,69
+train_0015,(59 - 58) * 5,hard,5
+train_0016,32 + 56,easy,88
+train_0017,99 - 98,easy,1
+train_0018,(86 - 79) * 3,hard,21
+train_0019,(36 - 17) * 4,hard,76
+train_0020,20 + 3 * 5,medium,35
+train_0021,43 + 76,easy,119
+train_0022,(92 - 78) * 2,hard,28
+train_0023,15 * 66 - 81,hard,909
+train_0024,89 - 85,easy,4
+train_0025,13 + 77,easy,90
+train_0026,(45 - 13) * 7,hard,224
+train_0027,56 - 33,easy,23
+train_0028,30 + 48,easy,78
+train_0029,(64 - 36) * 3,hard,84
+train_0030,(90 - 27) * 9,hard,567
+train_0031,91 - 83,easy,8
+train_0032,84 * 7,medium,588
+train_0033,43 * 73 - 39,hard,3100
+train_0034,84 + 3 * 3,medium,93
+train_0035,72 + 80,easy,152
+train_0036,11 * 41 - 50,hard,401
+train_0037,65 + 5 * 6,medium,95
+train_0038,11 + 3 * 5,medium,26
+train_0039,34 + 76,easy,110
+train_0040,(50 - 46) * 8,hard,32
+train_0041,96 - 80,easy,16
+train_0042,15 + 28,easy,43
+train_0043,(63 - 13) * 7,hard,350
+train_0044,17 + 51,easy,68
+train_0045,55 - 38,easy,17
+train_0046,(87 - 78) * 2,hard,18
+train_0047,14 * 19 - 79,hard,187
+train_0048,43 + 2 * 5,medium,53
+train_0049,49 + 2 * 3,medium,55
+train_0050,19 + 5 * 5,medium,44
+train_0051,47 + 59,easy,106
+train_0052,16 * 5,medium,80
+train_0053,11 * 89 - 65,hard,914
+train_0054,43 + 83,easy,126
+train_0055,26 * 86 - 32,hard,2204
+train_0056,51 * 4,medium,204
+train_0057,44 * 4,medium,176
+train_0058,19 + 4 * 5,medium,39
+train_0059,95 + 97,easy,192
+train_0060,(70 - 48) * 4,hard,88
+train_0061,16 + 6 * 9,medium,70
+train_0062,(91 - 74) * 2,hard,34
+train_0063,97 + 5 * 6,medium,127
+train_0064,83 - 50,easy,33
+train_0065,65 - 52,easy,13
+train_0066,45 + 48,easy,93
+train_0067,32 + 42,easy,74
+train_0068,40 - 15,easy,25
+train_0069,15 + 24,easy,39
+train_0070,40 + 5 * 7,medium,75
+train_0071,99 * 2,medium,198
+train_0072,(90 - 58) * 8,hard,256
+train_0073,34 - 24,easy,10
+train_0074,66 + 2 * 5,medium,76
+train_0075,49 * 3,medium,147
+train_0076,96 - 85,easy,11
+train_0077,20 + 27,easy,47
+train_0078,60 + 4 * 6,medium,84
+train_0079,44 - 41,easy,3
+train_0080,43 + 5 * 5,medium,68
+train_0081,(18 - 17) * 7,hard,7
+train_0082,(62 - 17) * 8,hard,360
+train_0083,11 + 81,easy,92
+train_0084,24 * 60 - 91,hard,1349
+train_0085,(28 - 22) * 2,hard,12
+train_0086,44 * 66 - 77,hard,2827
+train_0087,68 - 17,easy,51
+train_0088,32 * 5,medium,160
+train_0089,34 + 4 * 6,medium,58
+train_0090,82 * 4,medium,328
+train_0091,32 * 6,medium,192
+train_0092,28 + 36,easy,64
+train_0093,48 * 7,medium,336
+train_0094,38 - 19,easy,19
+train_0095,96 + 2 * 9,medium,114
+train_0096,86 * 8,medium,688
+train_0097,38 + 3 * 9,medium,65
+train_0098,85 * 5,medium,425
+train_0099,16 + 66,easy,82
+train_0100,83 + 94,easy,177
+train_0101,24 * 7,medium,168
+train_0102,57 - 28,easy,29
+train_0103,97 + 3 * 8,medium,121
+train_0104,(40 - 10) * 7,hard,210
+train_0105,23 + 96,easy,119
+train_0106,88 + 2 * 7,medium,102
+train_0107,86 - 71,easy,15
+train_0108,52 * 9,medium,468
+train_0109,95 + 3 * 8,medium,119
+train_0110,56 - 17,easy,39
+train_0111,(75 - 21) * 9,hard,486
+train_0112,34 * 73 - 22,hard,2460
+train_0113,74 + 93,easy,167
+train_0114,21 * 27 - 73,hard,494
+train_0115,(70 - 45) * 9,hard,225
+train_0116,72 + 91,easy,163
+train_0117,(91 - 37) * 2,hard,108
+train_0118,11 * 44 - 92,hard,392
+train_0119,(80 - 62) * 6,hard,108
+train_0120,44 * 5,medium,220
+train_0121,18 + 61,easy,79
+train_0122,56 + 98,easy,154
+train_0123,82 + 5 * 8,medium,122
+train_0124,51 * 2,medium,102
+train_0125,25 * 7,medium,175
+train_0126,85 - 14,easy,71
+train_0127,29 * 4,medium,116
+train_0128,75 + 5 * 8,medium,115
+train_0129,40 * 8,medium,320
+train_0130,55 * 60 - 58,hard,3242
+train_0131,24 * 83 - 14,hard,1978
+train_0132,61 + 2 * 8,medium,77
+train_0133,(69 - 44) * 9,hard,225
+train_0134,68 * 4,medium,272
+train_0135,66 * 6,medium,396
+train_0136,82 - 66,easy,16
+train_0137,48 + 6 * 8,medium,96
+train_0138,98 - 34,easy,64
+train_0139,39 * 8,medium,312
+train_0140,29 + 3 * 7,medium,50
+train_0141,(51 - 38) * 9,hard,117
+train_0142,59 * 63 - 54,hard,3663
+train_0143,55 - 22,easy,33
+train_0144,41 + 87,easy,128
+train_0145,75 + 2 * 5,medium,85
+train_0146,17 * 73 - 73,hard,1168
+train_0147,85 * 85 - 63,hard,7162
+train_0148,16 + 96,easy,112
+train_0149,94 - 14,easy,80
+train_0150,42 + 42,easy,84
+train_0151,84 * 8,medium,672
+train_0152,39 + 91,easy,130
+train_0153,68 * 9,medium,612
+train_0154,(74 - 21) * 4,hard,212
+train_0155,88 + 96,easy,184
+train_0156,53 + 2 * 9,medium,71
+train_0157,(95 - 58) * 2,hard,74
+train_0158,60 * 9,medium,540
+train_0159,31 + 61,easy,92
+train_0160,76 * 9,medium,684
+train_0161,28 * 90 - 50,hard,2470
+train_0162,(50 - 43) * 4,hard,28
+train_0163,95 - 41,easy,54
+train_0164,53 + 77,easy,130
+train_0165,64 - 34,easy,30
+train_0166,51 + 7 * 8,medium,107
+train_0167,94 - 37,easy,57
+train_0168,53 - 10,easy,43
+train_0169,69 * 3,medium,207
+train_0170,96 - 54,easy,42
+train_0171,67 - 67,easy,0
+train_0172,98 * 4,medium,392
+train_0173,(33 - 25) * 4,hard,32
+train_0174,36 + 98,easy,134
+train_0175,40 * 80 - 22,hard,3178
+train_0176,31 * 60 - 33,hard,1827
+train_0177,30 * 96 - 79,hard,2801
+train_0178,22 * 6,medium,132
+train_0179,16 * 64 - 38,hard,986
+train_0180,23 * 9,medium,207
+train_0181,36 * 53 - 69,hard,1839
+train_0182,17 + 66,easy,83
+train_0183,46 - 23,easy,23
+train_0184,36 + 59,easy,95
+train_0185,46 * 6,medium,276
+train_0186,41 - 36,easy,5
+train_0187,30 + 7 * 9,medium,93
+train_0188,16 + 22,easy,38
+train_0189,94 - 51,easy,43
+train_0190,29 + 59,easy,88
+train_0191,(42 - 31) * 2,hard,22
+train_0192,13 + 56,easy,69
+train_0193,23 + 26,easy,49
+train_0194,(76 - 28) * 8,hard,384
+train_0195,66 + 4 * 9,medium,102
+train_0196,86 - 24,easy,62
+train_0197,15 * 72 - 74,hard,1006
+train_0198,17 * 3,medium,51
+train_0199,78 + 5 * 7,medium,113
+train_0200,32 * 95 - 53,hard,2987
+train_0201,75 * 6,medium,450
+train_0202,(70 - 21) * 3,hard,147
+train_0203,(45 - 24) * 3,hard,63
+train_0204,49 * 66 - 88,hard,3146
+train_0205,15 * 43 - 20,hard,625
+train_0206,15 + 90,easy,105
+train_0207,55 * 88 - 93,hard,4747
+train_0208,99 - 80,easy,19
+train_0209,85 - 77,easy,8
+train_0210,94 + 2 * 5,medium,104
+train_0211,52 * 94 - 95,hard,4793
+train_0212,90 - 64,easy,26
+train_0213,85 * 4,medium,340
+train_0214,15 + 47,easy,62
+train_0215,43 + 51,easy,94
+train_0216,49 + 3 * 8,medium,73
+train_0217,82 + 5 * 6,medium,112
+train_0218,(37 - 12) * 5,hard,125
+train_0219,21 * 34 - 67,hard,647
+train_0220,88 + 6 * 7,medium,130
+train_0221,(55 - 16) * 3,hard,117
+train_0222,75 - 54,easy,21
+train_0223,56 * 5,medium,280
+train_0224,68 * 78 - 82,hard,5222
+train_0225,(60 - 60) * 9,hard,0
+train_0226,85 * 7,medium,595
+train_0227,29 * 48 - 53,hard,1339
+train_0228,(34 - 11) * 2,hard,46
+train_0229,91 + 3 * 6,medium,109
+train_0230,(82 - 73) * 9,hard,81
+train_0231,93 - 21,easy,72
+train_0232,63 * 71 - 56,hard,4417
+train_0233,77 * 86 - 61,hard,6561
+train_0234,60 * 87 - 51,hard,5169
+train_0235,66 * 9,medium,594
+train_0236,55 + 63,easy,118
+train_0237,94 - 35,easy,59
+train_0238,27 * 41 - 98,hard,1009
+train_0239,16 * 39 - 31,hard,593
+train_0240,90 - 74,easy,16
+train_0241,25 * 66 - 87,hard,1563
+train_0242,76 + 2 * 3,medium,82
+train_0243,69 + 3 * 9,medium,96
+train_0244,(64 - 63) * 6,hard,6
+train_0245,81 - 58,easy,23
+train_0246,68 - 40,easy,28
+train_0247,46 + 66,easy,112
+train_0248,34 + 69,easy,103
+train_0249,16 + 99,easy,115
+train_0250,38 + 8 * 9,medium,110
+train_0251,34 - 32,easy,2
+train_0252,21 + 62,easy,83
+train_0253,26 * 47 - 30,hard,1192
+train_0254,42 + 90,easy,132
+train_0255,74 + 4 * 6,medium,98
+train_0256,17 + 85,easy,102
+train_0257,18 * 4,medium,72
+train_0258,96 + 3 * 5,medium,111
+train_0259,61 - 42,easy,19
+train_0260,88 - 29,easy,59
+train_0261,(86 - 70) * 7,hard,112
+train_0262,34 * 60 - 28,hard,2012
+train_0263,67 - 35,easy,32
+train_0264,80 - 59,easy,21
+train_0265,(89 - 48) * 5,hard,205
+train_0266,19 - 16,easy,3
+train_0267,25 * 2,medium,50
+train_0268,(68 - 26) * 6,hard,252
+train_0269,21 + 95,easy,116
+train_0270,59 * 62 - 12,hard,3646
+train_0271,47 + 55,easy,102
+train_0272,81 - 20,easy,61
+train_0273,78 * 81 - 49,hard,6269
+train_0274,16 + 2 * 6,medium,28
+train_0275,56 * 4,medium,224
+train_0276,15 * 25 - 43,hard,332
+train_0277,14 * 2,medium,28
+train_0278,37 * 9,medium,333
+train_0279,47 - 28,easy,19
+train_0280,75 * 2,medium,150
+train_0281,(97 - 18) * 2,hard,158
+train_0282,69 + 2 * 8,medium,85
+train_0283,44 * 3,medium,132
+train_0284,19 + 2 * 3,medium,25
+train_0285,15 * 6,medium,90
+train_0286,38 * 88 - 89,hard,3255
+train_0287,85 - 33,easy,52
+train_0288,94 * 4,medium,376
+train_0289,42 - 36,easy,6
+train_0290,57 - 26,easy,31
+train_0291,58 * 6,medium,348
+train_0292,55 - 31,easy,24
+train_0293,15 + 96,easy,111
+train_0294,36 + 44,easy,80
+train_0295,38 + 43,easy,81
+train_0296,92 + 3 * 7,medium,113
+train_0297,74 * 7,medium,518
+train_0298,84 - 52,easy,32
+train_0299,76 * 95 - 73,hard,7147
+train_0300,28 * 48 - 99,hard,1245
+train_0301,34 - 13,easy,21
+train_0302,45 * 65 - 57,hard,2868
+train_0303,26 * 7,medium,182
+train_0304,(80 - 29) * 9,hard,459
+train_0305,(74 - 12) * 7,hard,434
+train_0306,83 + 7 * 8,medium,139
+train_0307,64 * 7,medium,448
+train_0308,69 - 63,easy,6
+train_0309,(58 - 16) * 2,hard,84
+train_0310,48 + 76,easy,124
+train_0311,82 + 3 * 5,medium,97
+train_0312,76 + 4 * 6,medium,100
+train_0313,58 * 89 - 53,hard,5109
+train_0314,49 - 29,easy,20
+train_0315,72 - 41,easy,31
+train_0316,25 * 77 - 25,hard,1900
+train_0317,33 + 3 * 6,medium,51
+train_0318,46 * 2,medium,92
+train_0319,36 * 50 - 41,hard,1759
+train_0320,58 + 89,easy,147
+train_0321,58 * 8,medium,464
+train_0322,47 * 8,medium,376
+train_0323,21 + 2 * 7,medium,35
+train_0324,13 * 80 - 75,hard,965
+train_0325,97 - 63,easy,34
+train_0326,61 * 3,medium,183
+train_0327,98 - 55,easy,43
+train_0328,42 * 73 - 50,hard,3016
+train_0329,64 + 2 * 9,medium,82
+train_0330,73 * 8,medium,584
+train_0331,85 + 6 * 7,medium,127
+train_0332,12 + 23,easy,35
+train_0333,(73 - 64) * 5,hard,45
+train_0334,(54 - 44) * 3,hard,30
+train_0335,(84 - 76) * 6,hard,48
+train_0336,(77 - 30) * 2,hard,94
+train_0337,22 * 31 - 87,hard,595
+train_0338,57 + 7 * 9,medium,120
+train_0339,13 * 5,medium,65
+train_0340,58 - 39,easy,19
+train_0341,59 * 4,medium,236
+train_0342,(87 - 56) * 8,hard,248
+train_0343,93 * 2,medium,186
+train_0344,50 + 4 * 9,medium,86
+train_0345,14 + 70,easy,84
+train_0346,54 + 55,easy,109
+train_0347,10 * 8,medium,80
+train_0348,21 + 30,easy,51
+train_0349,94 * 8,medium,752
+train_0350,81 - 76,easy,5
+train_0351,45 * 82 - 70,hard,3620
+train_0352,77 + 93,easy,170
+train_0353,10 * 74 - 46,hard,694
+train_0354,21 + 3 * 8,medium,45
+train_0355,27 * 2,medium,54
+train_0356,49 * 94 - 79,hard,4527
+train_0357,72 - 47,easy,25
+train_0358,12 + 2 * 3,medium,18
+train_0359,(20 - 13) * 8,hard,56
+train_0360,41 + 6 * 9,medium,95
+train_0361,39 + 50,easy,89
+train_0362,61 + 86,easy,147
+train_0363,38 + 82,easy,120
+train_0364,14 * 36 - 29,hard,475
+train_0365,70 * 5,medium,350
+train_0366,23 * 2,medium,46
+train_0367,68 + 99,easy,167
+train_0368,81 - 41,easy,40
+train_0369,87 * 6,medium,522
+train_0370,53 * 7,medium,371
+train_0371,29 * 9,medium,261
+train_0372,61 + 7 * 7,medium,110
+train_0373,14 + 18,easy,32
+train_0374,50 - 30,easy,20
+train_0375,(62 - 17) * 5,hard,225
+train_0376,33 + 56,easy,89
+train_0377,50 + 3 * 4,medium,62
+train_0378,11 + 20,easy,31
+train_0379,(75 - 65) * 5,hard,50
+train_0380,83 - 34,easy,49
+train_0381,12 * 72 - 93,hard,771
+train_0382,48 * 54 - 31,hard,2561
+train_0383,(59 - 59) * 6,hard,0
+train_0384,52 * 59 - 93,hard,2975
+train_0385,19 * 82 - 76,hard,1482
+train_0386,16 + 19,easy,35
+train_0387,52 * 69 - 84,hard,3504
+train_0388,13 * 68 - 54,hard,830
+train_0389,55 * 9,medium,495
+train_0390,86 - 51,easy,35
+train_0391,44 * 7,medium,308
+train_0392,23 + 6 * 9,medium,77
+train_0393,53 * 81 - 64,hard,4229
+train_0394,67 - 53,easy,14
+train_0395,15 + 21,easy,36
+train_0396,90 * 94 - 60,hard,8400
+train_0397,37 - 12,easy,25
+train_0398,39 * 3,medium,117
+train_0399,22 + 44,easy,66
+train_0400,39 * 7,medium,273
+train_0401,56 + 5 * 7,medium,91
+train_0402,91 - 32,easy,59
+train_0403,34 * 96 - 70,hard,3194
+train_0404,14 * 84 - 94,hard,1082
+train_0405,33 + 98,easy,131
+train_0406,87 * 88 - 38,hard,7618
+train_0407,41 * 79 - 71,hard,3168
+train_0408,22 * 80 - 29,hard,1731
+train_0409,21 + 3 * 5,medium,36
+train_0410,50 * 9,medium,450
+train_0411,16 * 35 - 83,hard,477
+train_0412,(33 - 29) * 6,hard,24
+train_0413,15 * 5,medium,75
+train_0414,20 * 93 - 66,hard,1794
+train_0415,66 + 5 * 9,medium,111
+train_0416,64 + 65,easy,129
+train_0417,81 + 85,easy,166
+train_0418,56 * 3,medium,168
+train_0419,51 + 56,easy,107
+train_0420,60 - 35,easy,25
+train_0421,26 + 68,easy,94
+train_0422,(69 - 28) * 5,hard,205
+train_0423,99 - 12,easy,87
+train_0424,(96 - 89) * 7,hard,49
+train_0425,68 + 88,easy,156
+train_0426,(45 - 21) * 7,hard,168
+train_0427,55 * 3,medium,165
+train_0428,70 + 2 * 9,medium,88
+train_0429,47 - 33,easy,14
+train_0430,96 - 94,easy,2
+train_0431,(70 - 23) * 6,hard,282
+train_0432,60 * 2,medium,120
+train_0433,(72 - 26) * 7,hard,322
+train_0434,91 - 59,easy,32
+train_0435,29 * 2,medium,58
+train_0436,31 + 98,easy,129
+train_0437,98 + 4 * 8,medium,130
+train_0438,21 * 3,medium,63
+train_0439,49 * 7,medium,343
+train_0440,25 * 3,medium,75
+train_0441,95 + 7 * 9,medium,158
+train_0442,91 + 8 * 8,medium,155
+train_0443,47 - 23,easy,24
+train_0444,(65 - 39) * 8,hard,208
+train_0445,(98 - 61) * 5,hard,185
+train_0446,(87 - 54) * 8,hard,264
+train_0447,25 * 8,medium,200
+train_0448,55 * 69 - 28,hard,3767
+train_0449,89 + 90,easy,179
+train_0450,(46 - 27) * 8,hard,152
+train_0451,53 * 99 - 45,hard,5202
+train_0452,64 + 8 * 8,medium,128
+train_0453,30 * 82 - 83,hard,2377
+train_0454,(77 - 63) * 5,hard,70
+train_0455,45 + 51,easy,96
+train_0456,66 - 11,easy,55
+train_0457,23 + 3 * 3,medium,32
+train_0458,(58 - 37) * 4,hard,84
+train_0459,59 + 4 * 8,medium,91
+train_0460,35 + 86,easy,121
+train_0461,49 * 89 - 50,hard,4311
+train_0462,93 * 6,medium,558
+train_0463,48 * 9,medium,432
+train_0464,87 + 6 * 7,medium,129
+train_0465,28 - 23,easy,5
+train_0466,50 + 6 * 6,medium,86
+train_0467,38 + 2 * 9,medium,56
+train_0468,22 * 98 - 32,hard,2124
+train_0469,27 - 11,easy,16
+train_0470,27 + 5 * 9,medium,72
+train_0471,91 - 27,easy,64
+train_0472,(98 - 77) * 6,hard,126
+train_0473,32 * 66 - 70,hard,2042
+train_0474,(72 - 72) * 3,hard,0
+train_0475,34 * 5,medium,170
+train_0476,51 + 86,easy,137
+train_0477,77 * 88 - 90,hard,6686
+train_0478,(77 - 62) * 5,hard,75
+train_0479,(69 - 53) * 9,hard,144
+train_0480,(16 - 16) * 4,hard,0
+train_0481,58 - 22,easy,36
+train_0482,22 * 24 - 32,hard,496
+train_0483,58 * 96 - 36,hard,5532
+train_0484,81 + 4 * 8,medium,113
+train_0485,91 * 9,medium,819
+train_0486,72 - 35,easy,37
+train_0487,37 + 75,easy,112
+train_0488,12 + 19,easy,31
+train_0489,20 + 73,easy,93
+train_0490,12 * 29 - 73,hard,275
+train_0491,80 - 65,easy,15
+train_0492,20 * 4,medium,80
+train_0493,90 * 6,medium,540
+train_0494,59 + 5 * 6,medium,89
+train_0495,57 + 63,easy,120
+train_0496,99 - 33,easy,66
+train_0497,(50 - 44) * 7,hard,42
+train_0498,98 - 29,easy,69
+train_0499,(66 - 43) * 6,hard,138
+train_0500,94 - 86,easy,8
+train_0501,61 + 4 * 7,medium,89
+train_0502,16 * 9,medium,144
+train_0503,51 + 84,easy,135
+train_0504,(98 - 69) * 8,hard,232
+train_0505,67 * 4,medium,268
+train_0506,73 + 5 * 6,medium,103
+train_0507,(77 - 52) * 5,hard,125
+train_0508,49 * 8,medium,392
+train_0509,38 - 14,easy,24
+train_0510,12 * 3,medium,36
+train_0511,22 + 33,easy,55
+train_0512,(39 - 23) * 6,hard,96
+train_0513,(94 - 44) * 5,hard,250
+train_0514,67 - 14,easy,53
+train_0515,77 + 3 * 9,medium,104
+train_0516,14 + 21,easy,35
+train_0517,68 - 56,easy,12
+train_0518,98 * 3,medium,294
+train_0519,(83 - 75) * 2,hard,16
+train_0520,89 * 3,medium,267
+train_0521,71 * 99 - 36,hard,6993
+train_0522,71 - 32,easy,39
+train_0523,11 + 87,easy,98
+train_0524,62 - 29,easy,33
+train_0525,43 + 5 * 9,medium,88
+train_0526,(87 - 32) * 4,hard,220
+train_0527,19 * 39 - 88,hard,653
+train_0528,44 * 86 - 89,hard,3695
+train_0529,93 - 53,easy,40
+train_0530,73 * 78 - 70,hard,5624
+train_0531,12 + 34,easy,46
+train_0532,29 - 22,easy,7
+train_0533,39 * 78 - 57,hard,2985
+train_0534,(74 - 12) * 5,hard,310
+train_0535,85 * 88 - 38,hard,7442
+train_0536,82 + 83,easy,165
+train_0537,86 + 87,easy,173
+train_0538,(71 - 60) * 2,hard,22
+train_0539,28 * 51 - 31,hard,1397
+train_0540,27 - 22,easy,5
+train_0541,45 * 5,medium,225
+train_0542,15 + 32,easy,47
+train_0543,21 + 6 * 9,medium,75
+train_0544,(69 - 44) * 7,hard,175
+train_0545,91 - 21,easy,70
+train_0546,(23 - 21) * 6,hard,12
+train_0547,66 - 13,easy,53
+train_0548,95 * 9,medium,855
+train_0549,(98 - 95) * 8,hard,24
+train_0550,(99 - 28) * 4,hard,284
+train_0551,70 * 2,medium,140
+train_0552,22 + 54,easy,76
+train_0553,97 - 19,easy,78
+train_0554,10 + 5 * 5,medium,35
+train_0555,59 + 5 * 7,medium,94
+train_0556,(61 - 57) * 6,hard,24
+train_0557,22 + 27,easy,49
+train_0558,34 * 79 - 47,hard,2639
+train_0559,(70 - 65) * 5,hard,25
+train_0560,83 * 9,medium,747
+train_0561,(77 - 24) * 8,hard,424
+train_0562,(61 - 14) * 4,hard,188
+train_0563,24 + 2 * 9,medium,42
+train_0564,11 + 98,easy,109
+train_0565,22 * 92 - 40,hard,1984
+train_0566,67 * 5,medium,335
+train_0567,18 + 2 * 8,medium,34
+train_0568,57 * 62 - 84,hard,3450
+train_0569,73 * 90 - 92,hard,6478
+train_0570,89 - 76,easy,13
+train_0571,82 + 2 * 8,medium,98
+train_0572,11 + 5 * 6,medium,41
+train_0573,86 + 90,easy,176
+train_0574,(60 - 30) * 9,hard,270
+train_0575,53 + 61,easy,114
+train_0576,(61 - 58) * 8,hard,24
+train_0577,72 - 63,easy,9
+train_0578,(56 - 44) * 7,hard,84
+train_0579,53 * 5,medium,265
+train_0580,91 - 47,easy,44
+train_0581,47 + 5 * 7,medium,82
+train_0582,48 * 64 - 61,hard,3011
+train_0583,(67 - 33) * 7,hard,238
+train_0584,48 * 6,medium,288
+train_0585,91 + 3 * 4,medium,103
+train_0586,84 * 88 - 52,hard,7340
+train_0587,(33 - 21) * 8,hard,96
+train_0588,24 + 4 * 6,medium,48
+train_0589,96 + 8 * 9,medium,168
+train_0590,(95 - 93) * 2,hard,4
+train_0591,28 * 91 - 25,hard,2523
+train_0592,66 + 84,easy,150
+train_0593,61 + 76,easy,137
+train_0594,58 - 55,easy,3
+train_0595,38 + 2 * 8,medium,54
+train_0596,28 * 87 - 22,hard,2414
+train_0597,(91 - 42) * 7,hard,343
+train_0598,(18 - 15) * 9,hard,27
+train_0599,55 + 74,easy,129
+train_0600,57 * 8,medium,456
+train_0601,99 + 2 * 8,medium,115
+train_0602,(61 - 39) * 8,hard,176
+train_0603,58 * 61 - 93,hard,3445
+train_0604,82 - 63,easy,19
+train_0605,62 - 59,easy,3
+train_0606,19 + 3 * 4,medium,31
+train_0607,79 - 19,easy,60
+train_0608,(14 - 11) * 9,hard,27
+train_0609,58 * 84 - 23,hard,4849
+train_0610,55 + 88,easy,143
+train_0611,47 * 55 - 32,hard,2553
+train_0612,55 * 98 - 31,hard,5359
+train_0613,(59 - 30) * 7,hard,203
+train_0614,(59 - 51) * 2,hard,16
+train_0615,(92 - 82) * 5,hard,50
+train_0616,24 * 8,medium,192
+train_0617,75 + 4 * 7,medium,103
+train_0618,42 * 60 - 28,hard,2492
+train_0619,(99 - 87) * 3,hard,36
+train_0620,84 - 10,easy,74
+train_0621,(83 - 15) * 8,hard,544
+train_0622,33 * 3,medium,99
+train_0623,88 * 5,medium,440
+train_0624,35 + 44,easy,79
+train_0625,11 + 72,easy,83
+train_0626,31 + 74,easy,105
+train_0627,67 + 3 * 7,medium,88
+train_0628,84 * 5,medium,420
+train_0629,70 * 94 - 25,hard,6555
+train_0630,16 * 69 - 52,hard,1052
+train_0631,83 + 2 * 4,medium,91
+train_0632,13 + 2 * 9,medium,31
+train_0633,(25 - 13) * 9,hard,108
+train_0634,80 - 55,easy,25
+train_0635,60 * 74 - 82,hard,4358
+train_0636,39 - 30,easy,9
+train_0637,57 - 31,easy,26
+train_0638,13 * 54 - 38,hard,664
+train_0639,79 + 5 * 9,medium,124
+train_0640,25 * 32 - 50,hard,750
+train_0641,95 * 99 - 40,hard,9365
+train_0642,75 - 36,easy,39
+train_0643,11 * 2,medium,22
+train_0644,55 * 5,medium,275
+train_0645,23 + 41,easy,64
+train_0646,(72 - 44) * 8,hard,224
+train_0647,33 - 27,easy,6
+train_0648,(66 - 12) * 6,hard,324
+train_0649,(95 - 21) * 9,hard,666
+train_0650,74 + 7 * 8,medium,130
+train_0651,20 + 32,easy,52
+train_0652,(79 - 68) * 4,hard,44
+train_0653,29 * 57 - 20,hard,1633
+train_0654,90 - 61,easy,29
+train_0655,96 * 7,medium,672
+train_0656,(84 - 23) * 6,hard,366
+train_0657,25 * 4,medium,100
+train_0658,42 * 9,medium,378
+train_0659,58 - 21,easy,37
+train_0660,61 * 7,medium,427
+train_0661,60 - 12,easy,48
+train_0662,25 * 5,medium,125
+train_0663,99 - 72,easy,27
+train_0664,49 + 3 * 7,medium,70
+train_0665,94 + 7 * 9,medium,157
+train_0666,55 * 88 - 89,hard,4751
+train_0667,73 - 64,easy,9
+train_0668,77 * 6,medium,462
+train_0669,38 + 63,easy,101
+train_0670,(87 - 38) * 5,hard,245
+train_0671,28 * 65 - 11,hard,1809
+train_0672,58 * 64 - 30,hard,3682
+train_0673,26 + 3 * 8,medium,50
+train_0674,12 + 3 * 6,medium,30
+train_0675,77 * 80 - 51,hard,6109
+train_0676,(95 - 24) * 3,hard,213
+train_0677,(77 - 52) * 6,hard,150
+train_0678,59 * 3,medium,177
+train_0679,(58 - 21) * 5,hard,185
+train_0680,(67 - 18) * 4,hard,196
+train_0681,20 + 3 * 3,medium,29
+train_0682,61 * 5,medium,305
+train_0683,(54 - 40) * 4,hard,56
+train_0684,57 * 63 - 79,hard,3512
+train_0685,(15 - 11) * 3,hard,12
+train_0686,26 * 8,medium,208
+train_0687,(72 - 42) * 5,hard,150
+train_0688,82 + 4 * 6,medium,106
+train_0689,87 - 11,easy,76
+train_0690,(32 - 22) * 8,hard,80
+train_0691,11 + 75,easy,86
+train_0692,(62 - 36) * 9,hard,234
+train_0693,82 - 27,easy,55
+train_0694,(99 - 33) * 8,hard,528
+train_0695,56 + 97,easy,153
+train_0696,47 * 6,medium,282
+train_0697,93 * 8,medium,744
+train_0698,39 + 2 * 3,medium,45
+train_0699,30 + 45,easy,75
+train_0700,(93 - 90) * 6,hard,18
+train_0701,(82 - 58) * 2,hard,48
+train_0702,91 - 74,easy,17
+train_0703,83 * 93 - 37,hard,7682
+train_0704,27 - 23,easy,4
+train_0705,26 - 23,easy,3
+train_0706,31 + 40,easy,71
+train_0707,41 + 81,easy,122
+train_0708,31 * 91 - 22,hard,2799
+train_0709,17 * 40 - 31,hard,649
+train_0710,(56 - 24) * 5,hard,160
+train_0711,53 * 58 - 35,hard,3039
+train_0712,91 - 23,easy,68
+train_0713,42 * 55 - 71,hard,2239
+train_0714,97 + 4 * 8,medium,129
+train_0715,58 + 66,easy,124
+train_0716,11 + 96,easy,107
+train_0717,25 + 6 * 7,medium,67
+train_0718,20 + 3 * 8,medium,44
+train_0719,(29 - 22) * 6,hard,42
+train_0720,59 + 2 * 6,medium,71
+train_0721,85 + 6 * 9,medium,139
+train_0722,(79 - 47) * 6,hard,192
+train_0723,41 + 3 * 3,medium,50
+train_0724,62 - 51,easy,11
+train_0725,75 - 20,easy,55
+train_0726,22 * 7,medium,154
+train_0727,31 + 2 * 2,medium,35
+train_0728,60 * 8,medium,480
+train_0729,(30 - 22) * 8,hard,64
+train_0730,37 * 45 - 91,hard,1574
+train_0731,88 + 95,easy,183
+train_0732,70 * 3,medium,210
+train_0733,78 - 28,easy,50
+train_0734,30 - 25,easy,5
+train_0735,33 - 12,easy,21
+train_0736,47 + 70,easy,117
+train_0737,11 * 61 - 53,hard,618
+train_0738,39 * 88 - 70,hard,3362
+train_0739,74 + 6 * 7,medium,116
+train_0740,28 + 81,easy,109
+train_0741,85 - 57,easy,28
+train_0742,13 + 82,easy,95
+train_0743,70 - 58,easy,12
+train_0744,74 + 2 * 3,medium,80
+train_0745,47 + 7 * 8,medium,103
+train_0746,77 * 9,medium,693
+train_0747,15 + 5 * 9,medium,60
+train_0748,19 + 65,easy,84
+train_0749,11 * 8,medium,88
+train_0750,20 * 2,medium,40
+train_0751,(88 - 40) * 9,hard,432
+train_0752,(80 - 80) * 5,hard,0
+train_0753,35 - 16,easy,19
+train_0754,87 * 8,medium,696
+train_0755,85 - 41,easy,44
+train_0756,83 * 5,medium,415
+train_0757,57 * 4,medium,228
+train_0758,30 * 4,medium,120
+train_0759,(25 - 11) * 7,hard,98
+train_0760,(27 - 22) * 8,hard,40
+train_0761,67 + 5 * 5,medium,92
+train_0762,89 * 5,medium,445
+train_0763,89 - 18,easy,71
+train_0764,39 + 45,easy,84
+train_0765,19 + 97,easy,116
+train_0766,11 + 8 * 9,medium,83
+train_0767,89 + 4 * 5,medium,109
+train_0768,61 + 5 * 8,medium,101
+train_0769,37 * 6,medium,222
+train_0770,(21 - 13) * 5,hard,40
+train_0771,61 * 9,medium,549
+train_0772,62 * 4,medium,248
+train_0773,(89 - 65) * 6,hard,144
+train_0774,35 - 33,easy,2
+train_0775,69 - 16,easy,53
+train_0776,12 * 9,medium,108
+train_0777,(99 - 49) * 2,hard,100
+train_0778,45 + 66,easy,111
+train_0779,(95 - 28) * 7,hard,469
+train_0780,12 * 48 - 43,hard,533
+train_0781,(96 - 15) * 2,hard,162
+train_0782,(96 - 67) * 3,hard,87
+train_0783,25 + 91,easy,116
+train_0784,98 - 45,easy,53
+train_0785,(96 - 40) * 5,hard,280
+train_0786,23 + 38,easy,61
+train_0787,(94 - 48) * 3,hard,138
+train_0788,64 * 6,medium,384
+train_0789,72 * 72 - 89,hard,5095
+train_0790,59 + 63,easy,122
+train_0791,17 * 47 - 59,hard,740
+train_0792,39 + 59,easy,98
+train_0793,65 * 5,medium,325
+train_0794,20 + 93,easy,113
+train_0795,18 + 3 * 6,medium,36
+train_0796,80 + 2 * 5,medium,90
+train_0797,47 * 71 - 33,hard,3304
+train_0798,24 + 4 * 5,medium,44
+train_0799,20 + 22,easy,42
+train_0800,44 + 4 * 4,medium,60
+train_0801,23 * 44 - 58,hard,954
+train_0802,28 + 40,easy,68
+train_0803,51 + 5 * 7,medium,86
+train_0804,60 + 2 * 6,medium,72
+train_0805,48 + 4 * 4,medium,64
+train_0806,20 * 5,medium,100
+train_0807,79 + 4 * 6,medium,103
+train_0808,(88 - 27) * 2,hard,122
+train_0809,55 + 92,easy,147
+train_0810,76 * 96 - 89,hard,7207
+train_0811,(35 - 16) * 6,hard,114
+train_0812,80 * 92 - 34,hard,7326
+train_0813,16 * 51 - 21,hard,795
+train_0814,31 + 35,easy,66
+train_0815,33 - 25,easy,8
+train_0816,20 * 27 - 62,hard,478
+train_0817,74 * 75 - 99,hard,5451
+train_0818,16 + 65,easy,81
+train_0819,32 + 7 * 7,medium,81
+train_0820,48 * 3,medium,144
+train_0821,84 - 33,easy,51
+train_0822,18 + 67,easy,85
+train_0823,44 + 66,easy,110
+train_0824,87 + 90,easy,177
+train_0825,47 - 40,easy,7
+train_0826,72 + 5 * 7,medium,107
+train_0827,81 * 8,medium,648
+train_0828,31 * 68 - 35,hard,2073
+train_0829,10 * 23 - 81,hard,149
+train_0830,12 + 80,easy,92
+train_0831,59 * 95 - 38,hard,5567
+train_0832,(84 - 53) * 5,hard,155
+train_0833,19 * 44 - 39,hard,797
+train_0834,14 + 41,easy,55
+train_0835,40 + 41,easy,81
+train_0836,33 - 30,easy,3
+train_0837,79 + 4 * 8,medium,111
+train_0838,(82 - 81) * 4,hard,4
+train_0839,78 - 14,easy,64
+train_0840,41 + 4 * 7,medium,69
+train_0841,49 * 78 - 67,hard,3755
+train_0842,(48 - 46) * 9,hard,18
+train_0843,(40 - 22) * 6,hard,108
+train_0844,44 + 7 * 8,medium,100
+train_0845,41 + 80,easy,121
+train_0846,10 + 31,easy,41
+train_0847,68 * 93 - 97,hard,6227
+train_0848,19 * 29 - 99,hard,452
+train_0849,57 * 2,medium,114
+train_0850,99 * 8,medium,792
+train_0851,38 + 47,easy,85
+train_0852,98 * 8,medium,784
+train_0853,23 + 81,easy,104
+train_0854,62 - 22,easy,40
+train_0855,36 + 61,easy,97
+train_0856,90 + 3 * 4,medium,102
+train_0857,49 * 80 - 10,hard,3910
+train_0858,30 * 3,medium,90
+train_0859,23 * 6,medium,138
+train_0860,46 * 5,medium,230
+train_0861,27 * 59 - 23,hard,1570
+train_0862,27 * 5,medium,135
+train_0863,12 + 6 * 8,medium,60
+train_0864,31 * 2,medium,62
+train_0865,36 + 45,easy,81
+train_0866,(92 - 36) * 8,hard,448
+train_0867,76 * 90 - 95,hard,6745
+train_0868,68 - 63,easy,5
+train_0869,(33 - 18) * 2,hard,30
+train_0870,64 - 20,easy,44
+train_0871,52 - 48,easy,4
+train_0872,30 + 74,easy,104
+train_0873,(22 - 12) * 3,hard,30
+train_0874,(43 - 10) * 8,hard,264
+train_0875,64 + 4 * 6,medium,88
+train_0876,(62 - 18) * 6,hard,264
+train_0877,38 + 74,easy,112
+train_0878,94 + 2 * 3,medium,100
+train_0879,(98 - 17) * 4,hard,324
+train_0880,46 + 5 * 7,medium,81
+train_0881,57 + 4 * 6,medium,81
+train_0882,63 * 5,medium,315
+train_0883,73 + 91,easy,164
+train_0884,82 * 8,medium,656
+train_0885,(62 - 28) * 7,hard,238
+train_0886,28 + 47,easy,75
+train_0887,67 + 3 * 8,medium,91
+train_0888,95 * 6,medium,570
+train_0889,64 - 18,easy,46
+train_0890,84 * 6,medium,504
+train_0891,60 - 21,easy,39
+train_0892,69 - 37,easy,32
+train_0893,47 * 52 - 75,hard,2369
+train_0894,60 * 6,medium,360
+train_0895,86 - 32,easy,54
+train_0896,74 + 4 * 9,medium,110
+train_0897,48 + 67,easy,115
+train_0898,14 + 35,easy,49
+train_0899,(90 - 80) * 9,hard,90
+train_0900,55 * 2,medium,110
+train_0901,77 * 89 - 49,hard,6804
+train_0902,(42 - 10) * 6,hard,192
+train_0903,(69 - 40) * 6,hard,174
+train_0904,39 + 4 * 5,medium,59
+train_0905,51 - 47,easy,4
+train_0906,42 * 72 - 93,hard,2931
+train_0907,77 * 8,medium,616
+train_0908,(72 - 44) * 7,hard,196
+train_0909,48 + 8 * 9,medium,120
+train_0910,34 + 2 * 6,medium,46
+train_0911,26 + 3 * 7,medium,47
+train_0912,92 - 41,easy,51
+train_0913,(75 - 43) * 6,hard,192
+train_0914,28 * 38 - 98,hard,966
+train_0915,(96 - 35) * 3,hard,183
+train_0916,56 + 3 * 5,medium,71
+train_0917,31 * 51 - 37,hard,1544
+train_0918,63 - 37,easy,26
+train_0919,(90 - 18) * 3,hard,216
+train_0920,(40 - 35) * 8,hard,40
+train_0921,78 * 2,medium,156
+train_0922,92 - 66,easy,26
+train_0923,33 + 78,easy,111
+train_0924,99 - 57,easy,42
+train_0925,99 - 23,easy,76
+train_0926,57 * 65 - 45,hard,3660
+train_0927,51 + 6 * 8,medium,99
+train_0928,77 - 54,easy,23
+train_0929,62 + 2 * 3,medium,68
+train_0930,51 * 93 - 23,hard,4720
+train_0931,39 * 9,medium,351
+train_0932,27 * 83 - 47,hard,2194
+train_0933,17 + 72,easy,89
+train_0934,40 * 87 - 53,hard,3427
+train_0935,38 - 38,easy,0
+train_0936,26 + 84,easy,110
+train_0937,37 * 2,medium,74
+train_0938,69 + 94,easy,163
+train_0939,(87 - 81) * 7,hard,42
+train_0940,(89 - 25) * 6,hard,384
+train_0941,41 + 3 * 9,medium,68
+train_0942,45 * 72 - 58,hard,3182
+train_0943,35 * 58 - 41,hard,1989
+train_0944,17 * 7,medium,119
+train_0945,28 * 2,medium,56
+train_0946,(68 - 53) * 3,hard,45
+train_0947,42 * 2,medium,84
+train_0948,95 - 71,easy,24
+train_0949,86 * 5,medium,430
+train_0950,23 * 5,medium,115
+train_0951,38 * 96 - 25,hard,3623
+train_0952,(84 - 30) * 8,hard,432
+train_0953,61 * 94 - 87,hard,5647
+train_0954,35 + 71,easy,106
+train_0955,49 * 77 - 42,hard,3731
+train_0956,99 + 6 * 8,medium,147
+train_0957,27 * 58 - 45,hard,1521
+train_0958,(93 - 88) * 2,hard,10
+train_0959,22 + 40,easy,62
+train_0960,30 * 60 - 77,hard,1723
+train_0961,(95 - 45) * 3,hard,150
+train_0962,90 - 29,easy,61
+train_0963,95 + 2 * 8,medium,111
+train_0964,47 - 10,easy,37
+train_0965,24 * 38 - 79,hard,833
+train_0966,63 * 2,medium,126
+train_0967,40 * 67 - 89,hard,2591
+train_0968,23 * 45 - 87,hard,948
+train_0969,89 - 74,easy,15
+train_0970,52 * 96 - 72,hard,4920
+train_0971,29 - 19,easy,10
+train_0972,21 + 2 * 5,medium,31
+train_0973,23 * 3,medium,69
+train_0974,80 * 88 - 65,hard,6975
+train_0975,89 * 94 - 85,hard,8281
+train_0976,79 * 93 - 55,hard,7292
+train_0977,(78 - 22) * 6,hard,336
+train_0978,22 + 36,easy,58
+train_0979,51 - 46,easy,5
+train_0980,75 * 8,medium,600
+train_0981,56 + 79,easy,135
+train_0982,90 * 5,medium,450
+train_0983,19 + 6 * 7,medium,61
+train_0984,46 + 96,easy,142
+train_0985,53 * 4,medium,212
+train_0986,38 * 54 - 32,hard,2020
+train_0987,38 * 63 - 56,hard,2338
+train_0988,10 * 6,medium,60
+train_0989,67 + 91,easy,158
+train_0990,80 * 9,medium,720
+train_0991,48 - 41,easy,7
+train_0992,82 - 55,easy,27
+train_0993,91 - 16,easy,75
+train_0994,(39 - 19) * 7,hard,140
+train_0995,89 - 48,easy,41
+train_0996,(90 - 19) * 8,hard,568
+train_0997,98 - 87,easy,11
+train_0998,(56 - 30) * 6,hard,156
+train_0999,47 + 3 * 7,medium,68
+train_1000,43 + 5 * 8,medium,83
+train_1001,49 + 4 * 6,medium,73
+train_1002,(96 - 83) * 9,hard,117
+train_1003,28 + 3 * 5,medium,43
+train_1004,10 + 98,easy,108
+train_1005,85 + 2 * 3,medium,91
+train_1006,(35 - 17) * 2,hard,36
+train_1007,87 - 86,easy,1
+train_1008,20 + 74,easy,94
+train_1009,(77 - 16) * 7,hard,427
+train_1010,34 * 67 - 76,hard,2202
+train_1011,29 * 3,medium,87
+train_1012,46 * 7,medium,322
+train_1013,63 * 6,medium,378
+train_1014,56 + 5 * 6,medium,86
+train_1015,21 * 26 - 10,hard,536
+train_1016,43 + 2 * 3,medium,49
+train_1017,38 * 61 - 60,hard,2258
+train_1018,24 + 69,easy,93
+train_1019,95 + 3 * 7,medium,116
+train_1020,57 + 3 * 6,medium,75
+train_1021,22 + 31,easy,53
+train_1022,94 * 6,medium,564
+train_1023,52 * 6,medium,312
+train_1024,88 - 86,easy,2
+train_1025,27 + 44,easy,71
+train_1026,19 + 48,easy,67
+train_1027,98 + 3 * 6,medium,116
+train_1028,30 + 5 * 6,medium,60
+train_1029,33 - 31,easy,2
+train_1030,(96 - 41) * 9,hard,495
+train_1031,(72 - 51) * 7,hard,147
+train_1032,16 - 12,easy,4
+train_1033,24 * 44 - 97,hard,959
+train_1034,38 + 67,easy,105
+train_1035,60 + 2 * 3,medium,66
+train_1036,35 - 24,easy,11
+train_1037,(69 - 45) * 5,hard,120
+train_1038,93 * 99 - 24,hard,9183
+train_1039,84 + 4 * 5,medium,104
+train_1040,56 * 7,medium,392
+train_1041,(97 - 75) * 7,hard,154
+train_1042,33 + 7 * 8,medium,89
+train_1043,41 + 7 * 8,medium,97
+train_1044,76 * 5,medium,380
+train_1045,33 + 51,easy,84
+train_1046,28 + 64,easy,92
+train_1047,89 - 25,easy,64
+train_1048,85 * 6,medium,510
+train_1049,19 * 28 - 51,hard,481
+train_1050,(90 - 51) * 2,hard,78
+train_1051,50 + 2 * 7,medium,64
+train_1052,57 * 3,medium,171
+train_1053,68 + 5 * 5,medium,93
+train_1054,87 - 76,easy,11
+train_1055,31 * 70 - 74,hard,2096
+train_1056,50 - 42,easy,8
+train_1057,49 - 22,easy,27
+train_1058,47 * 76 - 36,hard,3536
+train_1059,39 + 4 * 9,medium,75
+train_1060,(27 - 18) * 4,hard,36
+train_1061,18 + 33,easy,51
+train_1062,47 + 49,easy,96
+train_1063,59 + 3 * 6,medium,77
+train_1064,35 * 39 - 19,hard,1346
+train_1065,63 - 16,easy,47
+train_1066,(70 - 33) * 3,hard,111
+train_1067,(28 - 20) * 5,hard,40
+train_1068,66 * 8,medium,528
+train_1069,(25 - 12) * 8,hard,104
+train_1070,(99 - 26) * 4,hard,292
+train_1071,98 * 99 - 58,hard,9644
+train_1072,26 + 3 * 9,medium,53
+train_1073,51 - 10,easy,41
+train_1074,26 + 71,easy,97
+train_1075,97 - 90,easy,7
+train_1076,(87 - 67) * 7,hard,140
+train_1077,31 + 2 * 9,medium,49
+train_1078,35 * 8,medium,280
+train_1079,14 * 60 - 31,hard,809
+train_1080,51 - 34,easy,17
+train_1081,13 * 69 - 46,hard,851
+train_1082,(43 - 14) * 2,hard,58
+train_1083,15 + 98,easy,113
+train_1084,53 + 95,easy,148
+train_1085,83 - 29,easy,54
+train_1086,69 + 2 * 3,medium,75
+train_1087,17 * 54 - 71,hard,847
+train_1088,13 + 14,easy,27
+train_1089,54 + 82,easy,136
+train_1090,12 + 84,easy,96
+train_1091,28 * 52 - 36,hard,1420
+train_1092,62 + 3 * 9,medium,89
+train_1093,76 * 4,medium,304
+train_1094,18 + 51,easy,69
+train_1095,66 + 2 * 7,medium,80
+train_1096,29 + 4 * 6,medium,53
+train_1097,88 + 2 * 2,medium,92
+train_1098,81 * 2,medium,162
+train_1099,71 - 16,easy,55
+train_1100,63 + 4 * 6,medium,87
+train_1101,37 + 59,easy,96
+train_1102,98 * 5,medium,490
+train_1103,72 + 6 * 8,medium,120
+train_1104,13 + 45,easy,58
+train_1105,(59 - 15) * 2,hard,88
+train_1106,19 + 53,easy,72
+train_1107,45 + 78,easy,123
+train_1108,88 * 6,medium,528
+train_1109,29 + 5 * 6,medium,59
+train_1110,44 - 34,easy,10
+train_1111,23 + 3 * 5,medium,38
+train_1112,30 * 34 - 10,hard,1010
+train_1113,36 * 45 - 83,hard,1537
+train_1114,93 * 4,medium,372
+train_1115,49 - 23,easy,26
+train_1116,58 * 63 - 97,hard,3557
+train_1117,97 * 4,medium,388
+train_1118,66 + 68,easy,134
+train_1119,62 + 81,easy,143
+train_1120,54 - 25,easy,29
+train_1121,32 + 3 * 7,medium,53
+train_1122,98 - 49,easy,49
+train_1123,(71 - 10) * 5,hard,305
+train_1124,39 + 74,easy,113
+train_1125,54 * 87 - 14,hard,4684
+train_1126,14 * 96 - 23,hard,1321
+train_1127,17 + 41,easy,58
+train_1128,82 - 24,easy,58
+train_1129,(90 - 46) * 5,hard,220
+train_1130,33 + 2 * 8,medium,49
+train_1131,50 - 43,easy,7
+train_1132,43 + 89,easy,132
+train_1133,40 * 60 - 12,hard,2388
+train_1134,71 * 2,medium,142
+train_1135,95 - 44,easy,51
+train_1136,46 - 22,easy,24
+train_1137,10 * 5,medium,50
+train_1138,(94 - 19) * 5,hard,375
+train_1139,62 * 8,medium,496
+train_1140,95 + 3 * 6,medium,113
+train_1141,26 * 3,medium,78
+train_1142,96 - 59,easy,37
+train_1143,41 + 76,easy,117
+train_1144,43 * 98 - 45,hard,4169
+train_1145,24 * 6,medium,144
+train_1146,80 * 2,medium,160
+train_1147,12 * 84 - 76,hard,932
+train_1148,(78 - 36) * 5,hard,210
+train_1149,58 * 83 - 94,hard,4720
+train_1150,75 - 63,easy,12
+train_1151,67 + 99,easy,166
+train_1152,66 - 37,easy,29
+train_1153,72 - 10,easy,62
+train_1154,95 - 50,easy,45
+train_1155,74 - 16,easy,58
+train_1156,17 - 14,easy,3
+train_1157,91 + 2 * 4,medium,99
+train_1158,13 * 28 - 94,hard,270
+train_1159,67 + 94,easy,161
+train_1160,79 + 5 * 8,medium,119
+train_1161,57 * 5,medium,285
+train_1162,27 + 4 * 5,medium,47
+train_1163,(13 - 12) * 3,hard,3
+train_1164,83 - 46,easy,37
+train_1165,(87 - 32) * 3,hard,165
+train_1166,77 + 2 * 9,medium,95
+train_1167,56 + 60,easy,116
+train_1168,(78 - 64) * 2,hard,28
+train_1169,(72 - 25) * 9,hard,423
+train_1170,12 - 12,easy,0
+train_1171,26 * 9,medium,234
+train_1172,19 + 77,easy,96
+train_1173,99 + 3 * 8,medium,123
+train_1174,49 - 36,easy,13
+train_1175,69 * 99 - 29,hard,6802
+train_1176,20 - 13,easy,7
+train_1177,54 + 69,easy,123
+train_1178,30 - 14,easy,16
+train_1179,80 - 58,easy,22
+train_1180,(15 - 11) * 6,hard,24
+train_1181,46 + 57,easy,103
+train_1182,(38 - 37) * 4,hard,4
+train_1183,(87 - 25) * 5,hard,310
+train_1184,20 * 7,medium,140
+train_1185,78 + 2 * 4,medium,86
+train_1186,65 + 4 * 8,medium,97
+train_1187,43 + 6 * 7,medium,85
+train_1188,75 + 4 * 9,medium,111
+train_1189,28 + 2 * 4,medium,36
+train_1190,(12 - 12) * 5,hard,0
+train_1191,91 - 77,easy,14
+train_1192,98 + 3 * 3,medium,107
+train_1193,62 - 19,easy,43
+train_1194,37 + 4 * 6,medium,61
+train_1195,49 + 59,easy,108
+train_1196,42 + 93,easy,135
+train_1197,19 + 50,easy,69
+train_1198,16 + 28,easy,44
+train_1199,55 * 70 - 85,hard,3765
+train_1200,47 * 79 - 19,hard,3694
+train_1201,70 * 78 - 90,hard,5370
+train_1202,69 * 7,medium,483
+train_1203,77 * 93 - 56,hard,7105
+train_1204,14 + 71,easy,85
+train_1205,56 - 25,easy,31
+train_1206,56 - 24,easy,32
+train_1207,97 - 46,easy,51
+train_1208,45 * 6,medium,270
+train_1209,74 * 2,medium,148
+train_1210,16 * 69 - 87,hard,1017
+train_1211,84 * 93 - 88,hard,7724
+train_1212,41 + 59,easy,100
+train_1213,62 * 3,medium,186
+train_1214,51 + 2 * 4,medium,59
+train_1215,78 - 72,easy,6
+train_1216,60 + 2 * 9,medium,78
+train_1217,35 + 2 * 5,medium,45
+train_1218,(83 - 42) * 2,hard,82
+train_1219,(43 - 19) * 9,hard,216
+train_1220,71 + 7 * 9,medium,134
+train_1221,40 + 88,easy,128
+train_1222,84 + 3 * 9,medium,111
+train_1223,91 + 6 * 9,medium,145
+train_1224,54 + 6 * 9,medium,108
+train_1225,37 + 39,easy,76
+train_1226,70 * 7,medium,490
+train_1227,(93 - 13) * 6,hard,480
+train_1228,68 - 43,easy,25
+train_1229,37 * 89 - 81,hard,3212
+train_1230,63 + 5 * 6,medium,93
+train_1231,10 * 53 - 37,hard,493
+train_1232,81 - 46,easy,35
+train_1233,27 * 4,medium,108
+train_1234,(49 - 15) * 4,hard,136
+train_1235,67 * 89 - 98,hard,5865
+train_1236,41 + 2 * 5,medium,51
+train_1237,16 + 5 * 6,medium,46
+train_1238,(90 - 75) * 9,hard,135
+train_1239,99 * 5,medium,495
+train_1240,43 * 3,medium,129
+train_1241,(44 - 20) * 6,hard,144
+train_1242,81 - 55,easy,26
+train_1243,64 + 76,easy,140
+train_1244,(77 - 17) * 9,hard,540
+train_1245,96 + 5 * 8,medium,136
+train_1246,21 + 6 * 8,medium,69
+train_1247,63 * 7,medium,441
+train_1248,51 * 69 - 78,hard,3441
+train_1249,76 + 88,easy,164
+train_1250,18 + 86,easy,104
+train_1251,79 + 4 * 5,medium,99
+train_1252,38 * 5,medium,190
+train_1253,57 + 4 * 7,medium,85
+train_1254,91 - 68,easy,23
+train_1255,62 + 3 * 7,medium,83
+train_1256,(97 - 56) * 9,hard,369
+train_1257,13 * 3,medium,39
+train_1258,91 - 50,easy,41
+train_1259,59 + 81,easy,140
+train_1260,(53 - 48) * 4,hard,20
+train_1261,58 + 2 * 4,medium,66
+train_1262,69 * 89 - 90,hard,6051
+train_1263,30 * 57 - 86,hard,1624
+train_1264,30 + 6 * 9,medium,84
+train_1265,(34 - 17) * 7,hard,119
+train_1266,50 * 4,medium,200
+train_1267,51 * 56 - 81,hard,2775
+train_1268,80 + 4 * 7,medium,108
+train_1269,41 * 73 - 89,hard,2904
+train_1270,16 * 2,medium,32
+train_1271,49 * 79 - 95,hard,3776
+train_1272,15 * 51 - 36,hard,729
+train_1273,66 - 51,easy,15
+train_1274,79 + 99,easy,178
+train_1275,(97 - 64) * 8,hard,264
+train_1276,(67 - 39) * 6,hard,168
+train_1277,68 - 45,easy,23
+train_1278,49 * 92 - 88,hard,4420
+train_1279,44 + 92,easy,136
+train_1280,14 * 9,medium,126
+train_1281,33 * 7,medium,231
+train_1282,46 + 75,easy,121
+train_1283,61 * 69 - 94,hard,4115
+train_1284,82 * 2,medium,164
+train_1285,14 * 62 - 62,hard,806
+train_1286,50 * 7,medium,350
+train_1287,52 - 40,easy,12
+train_1288,37 * 64 - 31,hard,2337
+train_1289,28 * 57 - 51,hard,1545
+train_1290,36 + 70,easy,106
+train_1291,10 + 5 * 6,medium,40
+train_1292,66 - 57,easy,9
+train_1293,45 * 88 - 41,hard,3919
+train_1294,(83 - 11) * 2,hard,144
+train_1295,74 - 22,easy,52
+train_1296,18 - 13,easy,5
+train_1297,(84 - 20) * 8,hard,512
+train_1298,23 * 67 - 55,hard,1486
+train_1299,36 * 5,medium,180
+train_1300,77 + 4 * 6,medium,101
+train_1301,48 - 30,easy,18
+train_1302,(81 - 11) * 9,hard,630
+train_1303,70 * 4,medium,280
+train_1304,95 + 4 * 6,medium,119
+train_1305,(89 - 45) * 7,hard,308
+train_1306,(82 - 53) * 7,hard,203
+train_1307,(53 - 47) * 9,hard,54
+train_1308,98 * 9,medium,882
+train_1309,35 - 11,easy,24
+train_1310,85 + 6 * 6,medium,121
+train_1311,68 * 73 - 66,hard,4898
+train_1312,22 * 67 - 17,hard,1457
+train_1313,44 - 25,easy,19
+train_1314,51 * 57 - 64,hard,2843
+train_1315,18 * 5,medium,90
+train_1316,25 + 3 * 3,medium,34
+train_1317,(68 - 67) * 5,hard,5
+train_1318,(84 - 72) * 2,hard,24
+train_1319,(61 - 34) * 2,hard,54
+train_1320,95 * 4,medium,380
+train_1321,47 * 72 - 75,hard,3309
+train_1322,91 + 4 * 4,medium,107
+train_1323,(73 - 21) * 9,hard,468
+train_1324,38 + 98,easy,136
+train_1325,84 * 2,medium,168
+train_1326,53 - 16,easy,37
+train_1327,(73 - 44) * 7,hard,203
+train_1328,90 + 7 * 9,medium,153
+train_1329,82 - 20,easy,62
+train_1330,13 * 21 - 74,hard,199
+train_1331,85 + 4 * 9,medium,121
+train_1332,16 * 28 - 88,hard,360
+train_1333,36 - 18,easy,18
+train_1334,61 + 73,easy,134
+train_1335,63 * 99 - 64,hard,6173
+train_1336,78 + 3 * 7,medium,99
+train_1337,92 - 34,easy,58
+train_1338,20 + 45,easy,65
+train_1339,22 * 2,medium,44
+train_1340,86 + 2 * 3,medium,92
+train_1341,76 * 8,medium,608
+train_1342,87 * 95 - 33,hard,8232
+train_1343,44 + 2 * 9,medium,62
+train_1344,18 * 6,medium,108
+train_1345,(94 - 50) * 6,hard,264
+train_1346,(45 - 15) * 5,hard,150
+train_1347,27 - 17,easy,10
+train_1348,30 * 5,medium,150
+train_1349,75 * 83 - 86,hard,6139
+train_1350,(72 - 41) * 4,hard,124
+train_1351,14 * 44 - 42,hard,574
+train_1352,99 * 7,medium,693
+train_1353,54 * 5,medium,270
+train_1354,(60 - 44) * 5,hard,80
+train_1355,58 + 73,easy,131
+train_1356,61 + 88,easy,149
+train_1357,61 * 6,medium,366
+train_1358,88 * 8,medium,704
+train_1359,41 + 98,easy,139
+train_1360,41 * 62 - 12,hard,2530
+train_1361,58 + 2 * 7,medium,72
+train_1362,20 + 26,easy,46
+train_1363,42 - 33,easy,9
+train_1364,(16 - 15) * 7,hard,7
+train_1365,33 + 2 * 9,medium,51
+train_1366,(83 - 22) * 5,hard,305
+train_1367,25 + 30,easy,55
+train_1368,35 + 96,easy,131
+train_1369,50 + 89,easy,139
+train_1370,43 * 61 - 12,hard,2611
+train_1371,12 + 7 * 9,medium,75
+train_1372,38 * 2,medium,76
+train_1373,85 * 9,medium,765
+train_1374,18 * 59 - 98,hard,964
+train_1375,(47 - 35) * 4,hard,48
+train_1376,77 * 3,medium,231
+train_1377,62 + 5 * 8,medium,102
+train_1378,79 * 7,medium,553
+train_1379,51 - 18,easy,33
+train_1380,(19 - 15) * 6,hard,24
+train_1381,(94 - 53) * 5,hard,205
+train_1382,98 * 2,medium,196
+train_1383,62 + 8 * 9,medium,134
+train_1384,(48 - 34) * 5,hard,70
+train_1385,(91 - 70) * 2,hard,42
+train_1386,46 * 3,medium,138
+train_1387,18 + 2 * 4,medium,26
+train_1388,74 - 10,easy,64
+train_1389,10 * 92 - 15,hard,905
+train_1390,80 - 40,easy,40
+train_1391,(66 - 10) * 4,hard,224
+train_1392,20 + 33,easy,53
+train_1393,41 * 93 - 59,hard,3754
+train_1394,(96 - 42) * 2,hard,108
+train_1395,32 + 87,easy,119
+train_1396,32 + 96,easy,128
+train_1397,(74 - 27) * 5,hard,235
+train_1398,75 + 2 * 3,medium,81
+train_1399,(50 - 40) * 3,hard,30
+train_1400,80 * 5,medium,400
+train_1401,(51 - 18) * 6,hard,198
+train_1402,28 * 5,medium,140
+train_1403,40 + 68,easy,108
+train_1404,43 + 72,easy,115
+train_1405,51 + 2 * 7,medium,65
+train_1406,21 * 5,medium,105
+train_1407,29 + 58,easy,87
+train_1408,(56 - 15) * 2,hard,82
+train_1409,42 * 3,medium,126
+train_1410,47 + 6 * 8,medium,95
+train_1411,24 * 2,medium,48
+train_1412,10 + 44,easy,54
+train_1413,(23 - 13) * 9,hard,90
+train_1414,54 * 2,medium,108
+train_1415,35 * 85 - 52,hard,2923
+train_1416,21 + 99,easy,120
+train_1417,73 - 34,easy,39
+train_1418,63 + 7 * 9,medium,126
+train_1419,42 + 92,easy,134
+train_1420,69 + 4 * 4,medium,85
+train_1421,72 * 2,medium,144
+train_1422,75 + 7 * 9,medium,138
+train_1423,46 * 8,medium,368
+train_1424,79 + 4 * 7,medium,107
+train_1425,27 + 5 * 7,medium,62
+train_1426,21 + 33,easy,54
+train_1427,(60 - 19) * 6,hard,246
+train_1428,43 + 2 * 4,medium,51
+train_1429,43 - 16,easy,27
+train_1430,(82 - 62) * 3,hard,60
+train_1431,94 * 5,medium,470
+train_1432,17 + 22,easy,39
+train_1433,22 * 3,medium,66
+train_1434,42 + 75,easy,117
+train_1435,(97 - 33) * 6,hard,384
+train_1436,66 - 39,easy,27
+train_1437,71 + 2 * 7,medium,85
+train_1438,87 * 91 - 40,hard,7877
+train_1439,64 - 30,easy,34
+train_1440,49 + 84,easy,133
+train_1441,13 + 41,easy,54
+train_1442,(40 - 32) * 4,hard,32
+train_1443,14 + 69,easy,83
+train_1444,61 - 61,easy,0
+train_1445,91 - 22,easy,69
+train_1446,31 + 94,easy,125
+train_1447,70 + 7 * 8,medium,126
+train_1448,(99 - 95) * 3,hard,12
+train_1449,64 * 9,medium,576
+train_1450,18 + 23,easy,41
+train_1451,38 - 20,easy,18
+train_1452,47 + 6 * 6,medium,83
+train_1453,27 * 32 - 88,hard,776
+train_1454,82 - 80,easy,2
+train_1455,32 + 51,easy,83
+train_1456,58 * 61 - 32,hard,3506
+train_1457,26 * 56 - 56,hard,1400
+train_1458,11 * 97 - 76,hard,991
+train_1459,(95 - 52) * 6,hard,258
+train_1460,47 - 42,easy,5
+train_1461,34 * 75 - 28,hard,2522
+train_1462,(20 - 19) * 7,hard,7
+train_1463,74 - 57,easy,17
+train_1464,67 + 7 * 9,medium,130
+train_1465,59 + 5 * 5,medium,84
+train_1466,46 + 6 * 7,medium,88
+train_1467,28 + 29,easy,57
+train_1468,33 + 94,easy,127
+train_1469,30 + 96,easy,126
+train_1470,(65 - 61) * 6,hard,24
+train_1471,49 * 9,medium,441
+train_1472,70 - 49,easy,21
+train_1473,10 * 9,medium,90
+train_1474,88 + 6 * 8,medium,136
+train_1475,(70 - 56) * 2,hard,28
+train_1476,53 + 83,easy,136
+train_1477,52 - 14,easy,38
+train_1478,29 * 50 - 23,hard,1427
+train_1479,76 - 25,easy,51
+train_1480,13 * 49 - 47,hard,590
+train_1481,30 + 9 * 9,medium,111
+train_1482,73 * 84 - 67,hard,6065
+train_1483,11 * 7,medium,77
+train_1484,41 * 6,medium,246
+train_1485,(68 - 17) * 6,hard,306
+train_1486,80 * 8,medium,640
+train_1487,(50 - 41) * 4,hard,36
+train_1488,14 - 10,easy,4
+train_1489,23 * 57 - 34,hard,1277
+train_1490,62 + 8 * 8,medium,126
+train_1491,(65 - 14) * 5,hard,255
+train_1492,89 * 8,medium,712
+train_1493,54 * 70 - 87,hard,3693
+train_1494,(73 - 50) * 9,hard,207
+train_1495,14 + 16,easy,30
+train_1496,42 * 95 - 35,hard,3955
+train_1497,92 * 9,medium,828
+train_1498,73 + 5 * 7,medium,108
+train_1499,94 - 84,easy,10
+train_1500,(96 - 65) * 9,hard,279
+train_1501,80 - 31,easy,49
+train_1502,97 * 5,medium,485
+train_1503,90 * 7,medium,630
+train_1504,71 * 7,medium,497
+train_1505,59 + 80,easy,139
+train_1506,(89 - 79) * 8,hard,80
+train_1507,96 - 90,easy,6
+train_1508,93 * 5,medium,465
+train_1509,79 * 93 - 15,hard,7332
+train_1510,(94 - 33) * 7,hard,427
+train_1511,64 + 3 * 8,medium,88
+train_1512,20 * 8,medium,160
+train_1513,18 + 6 * 7,medium,60
+train_1514,70 + 6 * 7,medium,112
+train_1515,26 + 72,easy,98
+train_1516,(45 - 41) * 9,hard,36
+train_1517,10 * 92 - 72,hard,848
+train_1518,68 * 7,medium,476
+train_1519,(84 - 74) * 2,hard,20
+train_1520,98 + 8 * 8,medium,162
+train_1521,16 + 2 * 7,medium,30
+train_1522,24 - 15,easy,9
+train_1523,60 - 52,easy,8
+train_1524,92 * 2,medium,184
+train_1525,(40 - 33) * 7,hard,49
+train_1526,70 * 6,medium,420
+train_1527,41 * 4,medium,164
+train_1528,68 * 90 - 43,hard,6077
+train_1529,(64 - 23) * 6,hard,246
+train_1530,80 * 3,medium,240
+train_1531,36 + 5 * 9,medium,81
+train_1532,78 - 76,easy,2
+train_1533,(79 - 21) * 2,hard,116
+train_1534,58 * 99 - 18,hard,5724
+train_1535,98 - 14,easy,84
+train_1536,34 * 6,medium,204
+train_1537,65 + 3 * 5,medium,80
+train_1538,11 * 6,medium,66
+train_1539,60 - 54,easy,6
+train_1540,40 + 77,easy,117
+train_1541,80 * 7,medium,560
+train_1542,(41 - 36) * 9,hard,45
+train_1543,15 * 83 - 76,hard,1169
+train_1544,51 + 91,easy,142
+train_1545,53 * 71 - 10,hard,3753
+train_1546,(89 - 60) * 3,hard,87
+train_1547,45 * 58 - 80,hard,2530
+train_1548,66 + 3 * 9,medium,93
+train_1549,(83 - 17) * 5,hard,330
+train_1550,20 * 68 - 15,hard,1345
+train_1551,96 - 83,easy,13
+train_1552,79 - 22,easy,57
+train_1553,45 * 9,medium,405
+train_1554,62 - 12,easy,50
+train_1555,(55 - 51) * 9,hard,36
+train_1556,50 - 37,easy,13
+train_1557,41 * 57 - 43,hard,2294
+train_1558,15 * 51 - 10,hard,755
+train_1559,(88 - 43) * 3,hard,135
+train_1560,76 + 8 * 8,medium,140
+train_1561,68 * 8,medium,544
+train_1562,24 * 61 - 25,hard,1439
+train_1563,68 + 89,easy,157
+train_1564,77 - 17,easy,60
+train_1565,39 + 3 * 6,medium,57
+train_1566,(75 - 60) * 5,hard,75
+train_1567,83 + 99,easy,182
+train_1568,74 - 27,easy,47
+train_1569,50 + 59,easy,109
+train_1570,(95 - 40) * 6,hard,330
+train_1571,(74 - 39) * 4,hard,140
+train_1572,20 * 9,medium,180
+train_1573,13 + 7 * 7,medium,62
+train_1574,92 + 98,easy,190
+train_1575,56 + 90,easy,146
+train_1576,52 * 95 - 41,hard,4899
+train_1577,(93 - 56) * 5,hard,185
+train_1578,41 - 39,easy,2
+train_1579,(58 - 46) * 5,hard,60
+train_1580,62 * 90 - 25,hard,5555
+train_1581,25 * 80 - 53,hard,1947
+train_1582,55 * 8,medium,440
+train_1583,15 + 5 * 8,medium,55
+train_1584,58 + 90,easy,148
+train_1585,12 + 62,easy,74
+train_1586,84 - 23,easy,61
+train_1587,13 * 78 - 29,hard,985
+train_1588,19 + 28,easy,47
+train_1589,53 + 76,easy,129
+train_1590,(54 - 53) * 4,hard,4
+train_1591,92 + 2 * 7,medium,106
+train_1592,60 + 2 * 7,medium,74
+train_1593,(81 - 76) * 5,hard,25
+train_1594,(31 - 21) * 3,hard,30
+train_1595,81 - 48,easy,33
+train_1596,49 - 11,easy,38
+train_1597,70 - 50,easy,20
+train_1598,(73 - 15) * 8,hard,464
+train_1599,74 + 91,easy,165
+train_1600,71 - 59,easy,12
+train_1601,49 - 17,easy,32
+train_1602,80 + 2 * 3,medium,86
+train_1603,56 + 4 * 8,medium,88
+train_1604,43 + 64,easy,107
+train_1605,44 - 33,easy,11
+train_1606,78 * 6,medium,468
+train_1607,73 - 67,easy,6
+train_1608,90 * 2,medium,180
+train_1609,17 * 51 - 98,hard,769
+train_1610,43 + 44,easy,87
+train_1611,12 * 8,medium,96
+train_1612,28 + 2 * 7,medium,42
+train_1613,49 * 6,medium,294
+train_1614,38 + 62,easy,100
+train_1615,68 - 39,easy,29
+train_1616,26 * 6,medium,156
+train_1617,71 - 67,easy,4
+train_1618,91 - 87,easy,4
+train_1619,(45 - 11) * 5,hard,170
+train_1620,68 + 4 * 5,medium,88
+train_1621,97 * 2,medium,194
+train_1622,72 - 42,easy,30
+train_1623,24 + 80,easy,104
+train_1624,85 * 93 - 15,hard,7890
+train_1625,40 * 2,medium,80
+train_1626,41 + 2 * 9,medium,59
+train_1627,86 + 88,easy,174
+train_1628,30 * 58 - 12,hard,1728
+train_1629,21 * 8,medium,168
+train_1630,30 + 4 * 6,medium,54
+train_1631,(44 - 14) * 7,hard,210
+train_1632,18 * 42 - 53,hard,703
+train_1633,32 + 5 * 7,medium,67
+train_1634,74 - 29,easy,45
+train_1635,(83 - 22) * 6,hard,366
+train_1636,89 * 9,medium,801
+train_1637,18 * 7,medium,126
+train_1638,68 * 2,medium,136
+train_1639,88 + 3 * 5,medium,103
+train_1640,85 - 42,easy,43
+train_1641,(32 - 26) * 8,hard,48
+train_1642,(79 - 65) * 2,hard,28
+train_1643,56 + 57,easy,113
+train_1644,(55 - 53) * 8,hard,16
+train_1645,20 * 99 - 40,hard,1940
+train_1646,34 + 38,easy,72
+train_1647,20 + 42,easy,62
+train_1648,61 + 66,easy,127
+train_1649,31 + 3 * 5,medium,46
+train_1650,14 * 72 - 21,hard,987
+train_1651,67 * 2,medium,134
+train_1652,98 + 5 * 7,medium,133
+train_1653,18 * 36 - 18,hard,630
+train_1654,37 - 34,easy,3
+train_1655,(91 - 16) * 9,hard,675
+train_1656,60 * 7,medium,420
+train_1657,75 * 3,medium,225
+train_1658,11 * 4,medium,44
+train_1659,87 - 81,easy,6
+train_1660,10 + 41,easy,51
+train_1661,45 + 2 * 7,medium,59
+train_1662,(60 - 31) * 8,hard,232
+train_1663,80 - 54,easy,26
+train_1664,47 * 7,medium,329
+train_1665,43 * 45 - 75,hard,1860
+train_1666,70 + 99,easy,169
+train_1667,30 - 20,easy,10
+train_1668,17 + 83,easy,100
+train_1669,42 + 64,easy,106
+train_1670,30 * 7,medium,210
+train_1671,28 * 44 - 85,hard,1147
+train_1672,93 + 93,easy,186
+train_1673,58 * 97 - 75,hard,5551
+train_1674,57 * 98 - 30,hard,5556
+train_1675,46 * 54 - 33,hard,2451
+train_1676,84 - 43,easy,41
+train_1677,35 * 5,medium,175
+train_1678,(87 - 19) * 9,hard,612
+train_1679,68 - 35,easy,33
+train_1680,49 * 63 - 53,hard,3034
+train_1681,80 * 6,medium,480
+train_1682,13 + 30,easy,43
+train_1683,35 + 63,easy,98
+train_1684,27 + 7 * 8,medium,83
+train_1685,85 - 52,easy,33
+train_1686,14 * 37 - 73,hard,445
+train_1687,18 + 5 * 8,medium,58
+train_1688,97 - 83,easy,14
+train_1689,11 * 98 - 86,hard,992
+train_1690,39 * 95 - 36,hard,3669
+train_1691,29 * 37 - 55,hard,1018
+train_1692,54 * 9,medium,486
+train_1693,(96 - 66) * 3,hard,90
+train_1694,(83 - 20) * 4,hard,252
+train_1695,52 * 65 - 91,hard,3289
+train_1696,50 + 54,easy,104
+train_1697,78 * 8,medium,624
+train_1698,33 + 49,easy,82
+train_1699,20 + 3 * 6,medium,38
+train_1700,22 + 3 * 5,medium,37
+train_1701,59 + 62,easy,121
+train_1702,26 * 5,medium,130
+train_1703,24 + 63,easy,87
+train_1704,21 + 36,easy,57
+train_1705,(63 - 38) * 3,hard,75
+train_1706,20 + 2 * 7,medium,34
+train_1707,(64 - 52) * 3,hard,36
+train_1708,82 * 83 - 38,hard,6768
+train_1709,19 + 8 * 9,medium,91
+train_1710,53 + 68,easy,121
+train_1711,49 + 54,easy,103
+train_1712,21 + 73,easy,94
+train_1713,16 * 7,medium,112
+train_1714,52 * 59 - 51,hard,3017
+train_1715,(57 - 13) * 3,hard,132
+train_1716,40 + 62,easy,102
+train_1717,17 + 4 * 8,medium,49
+train_1718,98 * 7,medium,686
+train_1719,62 * 87 - 90,hard,5304
+train_1720,91 + 2 * 9,medium,109
+train_1721,22 * 8,medium,176
+train_1722,25 + 98,easy,123
+train_1723,59 * 88 - 76,hard,5116
+train_1724,60 - 56,easy,4
+train_1725,(92 - 29) * 4,hard,252
+train_1726,35 * 4,medium,140
+train_1727,98 - 67,easy,31
+train_1728,70 + 3 * 9,medium,97
+train_1729,76 + 95,easy,171
+train_1730,92 - 49,easy,43
+train_1731,94 + 5 * 8,medium,134
+train_1732,13 + 15,easy,28
+train_1733,16 + 3 * 7,medium,37
+train_1734,50 * 81 - 11,hard,4039
+train_1735,87 * 2,medium,174
+train_1736,46 + 90,easy,136
+train_1737,44 * 69 - 31,hard,3005
+train_1738,32 * 51 - 87,hard,1545
+train_1739,(38 - 15) * 9,hard,207
+train_1740,11 + 51,easy,62
+train_1741,24 * 5,medium,120
+train_1742,(51 - 30) * 2,hard,42
+train_1743,39 + 5 * 8,medium,79
+train_1744,31 + 63,easy,94
+train_1745,55 * 94 - 78,hard,5092
+train_1746,17 * 95 - 35,hard,1580
+train_1747,48 + 92,easy,140
+train_1748,14 + 4 * 6,medium,38
+train_1749,75 - 65,easy,10
+train_1750,91 - 20,easy,71
+train_1751,80 + 91,easy,171
+train_1752,58 + 6 * 8,medium,106
+train_1753,99 - 14,easy,85
+train_1754,88 - 24,easy,64
+train_1755,(91 - 67) * 2,hard,48
+train_1756,52 * 89 - 50,hard,4578
+train_1757,38 - 22,easy,16
+train_1758,91 + 93,easy,184
+train_1759,40 + 87,easy,127
+train_1760,(74 - 52) * 7,hard,154
+train_1761,60 * 92 - 43,hard,5477
+train_1762,90 - 52,easy,38
+train_1763,16 * 27 - 25,hard,407
+train_1764,61 - 57,easy,4
+train_1765,76 - 19,easy,57
+train_1766,12 * 28 - 16,hard,320
+train_1767,40 * 59 - 19,hard,2341
+train_1768,82 + 6 * 9,medium,136
+train_1769,51 + 62,easy,113
+train_1770,94 + 95,easy,189
+train_1771,58 + 71,easy,129
+train_1772,65 * 97 - 60,hard,6245
+train_1773,(81 - 19) * 4,hard,248
+train_1774,16 * 99 - 50,hard,1534
+train_1775,(96 - 52) * 4,hard,176
+train_1776,(70 - 39) * 9,hard,279
+train_1777,43 * 4,medium,172
+train_1778,(89 - 65) * 2,hard,48
+train_1779,18 * 57 - 36,hard,990
+train_1780,30 + 2 * 8,medium,46
+train_1781,30 + 2 * 2,medium,34
+train_1782,(56 - 35) * 5,hard,105
+train_1783,63 + 3 * 9,medium,90
+train_1784,(88 - 84) * 2,hard,8
+train_1785,29 * 66 - 59,hard,1855
+train_1786,60 * 99 - 58,hard,5882
+train_1787,34 * 71 - 22,hard,2392
+train_1788,84 * 4,medium,336
+train_1789,55 * 87 - 63,hard,4722
+train_1790,34 * 8,medium,272
+train_1791,46 - 12,easy,34
+train_1792,76 - 41,easy,35
+train_1793,69 * 5,medium,345
+train_1794,97 * 99 - 19,hard,9584
+train_1795,58 * 93 - 12,hard,5382
+train_1796,(59 - 49) * 6,hard,60
+train_1797,(32 - 20) * 2,hard,24
+train_1798,72 + 8 * 9,medium,144
+train_1799,95 - 17,easy,78

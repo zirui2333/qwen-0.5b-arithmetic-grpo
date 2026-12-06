@@ -1,0 +1,9 @@
+{
+  "trainable_parameters": 964608,
+  "sft_epochs": 1,
+  "sft_lr": 8e-05,
+  "label_smoothing": 0.05,
+  "sft_seconds": 48.69,
+  "sft_peak_vram_gib": 5.22,
+  "gpu": "NVIDIA A100-SXM4-40GB"
+}

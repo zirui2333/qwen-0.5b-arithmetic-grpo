@@ -1,0 +1,601 @@
+id,expression,difficulty
+test_0000,62 - 17,easy
+test_0001,36 * 6,medium
+test_0002,(41 - 25) * 2,hard
+test_0003,21 + 50,easy
+test_0004,98 - 15,easy
+test_0005,79 - 73,easy
+test_0006,(90 - 84) * 4,hard
+test_0007,27 + 99,easy
+test_0008,21 * 58 - 66,hard
+test_0009,99 + 2 * 3,medium
+test_0010,57 + 7 * 8,medium
+test_0011,50 + 2 * 3,medium
+test_0012,54 + 86,easy
+test_0013,35 * 58 - 77,hard
+test_0014,85 - 61,easy
+test_0015,89 * 6,medium
+test_0016,99 - 79,easy
+test_0017,19 + 85,easy
+test_0018,62 - 46,easy
+test_0019,61 + 63,easy
+test_0020,85 + 2 * 8,medium
+test_0021,24 + 58,easy
+test_0022,48 - 33,easy
+test_0023,22 + 86,easy
+test_0024,17 * 90 - 28,hard
+test_0025,36 + 73,easy
+test_0026,(94 - 64) * 7,hard
+test_0027,83 - 26,easy
+test_0028,(62 - 12) * 8,hard
+test_0029,94 - 63,easy
+test_0030,(92 - 61) * 4,hard
+test_0031,19 * 9,medium
+test_0032,76 - 54,easy
+test_0033,(68 - 57) * 6,hard
+test_0034,81 * 4,medium
+test_0035,19 - 10,easy
+test_0036,70 * 89 - 16,hard
+test_0037,37 + 67,easy
+test_0038,90 - 60,easy
+test_0039,59 - 32,easy
+test_0040,44 + 50,easy
+test_0041,(84 - 37) * 9,hard
+test_0042,40 + 48,easy
+test_0043,(74 - 73) * 5,hard
+test_0044,(28 - 11) * 6,hard
+test_0045,35 + 99,easy
+test_0046,(72 - 27) * 7,hard
+test_0047,59 - 28,easy
+test_0048,18 + 3 * 3,medium
+test_0049,75 - 38,easy
+test_0050,79 + 2 * 5,medium
+test_0051,67 * 87 - 41,hard
+test_0052,11 + 3 * 7,medium
+test_0053,44 * 49 - 99,hard
+test_0054,20 * 80 - 30,hard
+test_0055,33 + 71,easy
+test_0056,41 + 2 * 7,medium
+test_0057,(70 - 67) * 2,hard
+test_0058,(96 - 35) * 4,hard
+test_0059,69 * 81 - 33,hard
+test_0060,43 * 9,medium
+test_0061,13 * 9,medium
+test_0062,(81 - 62) * 7,hard
+test_0063,21 + 89,easy
+test_0064,60 * 5,medium
+test_0065,72 * 96 - 69,hard
+test_0066,19 + 67,easy
+test_0067,42 - 41,easy
+test_0068,28 + 65,easy
+test_0069,73 * 4,medium
+test_0070,33 + 81,easy
+test_0071,67 * 68 - 47,hard
+test_0072,47 - 21,easy
+test_0073,75 - 50,easy
+test_0074,98 - 44,easy
+test_0075,58 * 2,medium
+test_0076,22 + 6 * 7,medium
+test_0077,15 * 4,medium
+test_0078,38 + 75,easy
+test_0079,97 + 6 * 9,medium
+test_0080,54 * 68 - 34,hard
+test_0081,71 + 74,easy
+test_0082,76 - 17,easy
+test_0083,96 + 6 * 6,medium
+test_0084,82 + 2 * 5,medium
+test_0085,32 * 81 - 26,hard
+test_0086,50 - 16,easy
+test_0087,79 * 5,medium
+test_0088,28 * 9,medium
+test_0089,31 * 7,medium
+test_0090,76 + 98,easy
+test_0091,18 + 6 * 9,medium
+test_0092,72 + 4 * 5,medium
+test_0093,64 + 2 * 3,medium
+test_0094,32 + 9 * 9,medium
+test_0095,62 * 94 - 66,hard
+test_0096,(90 - 41) * 4,hard
+test_0097,72 * 81 - 73,hard
+test_0098,58 - 48,easy
+test_0099,18 * 9,medium
+test_0100,52 + 76,easy
+test_0101,59 * 9,medium
+test_0102,77 * 88 - 52,hard
+test_0103,15 + 33,easy
+test_0104,22 + 3 * 7,medium
+test_0105,(77 - 58) * 9,hard
+test_0106,32 * 93 - 96,hard
+test_0107,47 * 88 - 83,hard
+test_0108,17 * 77 - 83,hard
+test_0109,60 + 71,easy
+test_0110,78 - 56,easy
+test_0111,84 * 90 - 28,hard
+test_0112,72 * 9,medium
+test_0113,74 * 6,medium
+test_0114,85 - 83,easy
+test_0115,(83 - 76) * 6,hard
+test_0116,76 + 2 * 7,medium
+test_0117,(78 - 14) * 4,hard
+test_0118,(90 - 85) * 9,hard
+test_0119,(32 - 28) * 7,hard
+test_0120,28 + 8 * 9,medium
+test_0121,59 + 3 * 5,medium
+test_0122,97 - 45,easy
+test_0123,34 * 61 - 90,hard
+test_0124,27 * 9,medium
+test_0125,34 * 99 - 43,hard
+test_0126,21 + 34,easy
+test_0127,38 * 38 - 59,hard
+test_0128,10 * 40 - 87,hard
+test_0129,69 * 4,medium
+test_0130,53 + 64,easy
+test_0131,92 + 4 * 5,medium
+test_0132,47 - 44,easy
+test_0133,(41 - 20) * 4,hard
+test_0134,39 * 5,medium
+test_0135,82 - 68,easy
+test_0136,(57 - 16) * 3,hard
+test_0137,59 + 86,easy
+test_0138,(67 - 54) * 8,hard
+test_0139,38 * 76 - 68,hard
+test_0140,(96 - 72) * 6,hard
+test_0141,67 + 85,easy
+test_0142,23 + 4 * 5,medium
+test_0143,89 * 7,medium
+test_0144,(74 - 36) * 2,hard
+test_0145,28 * 35 - 31,hard
+test_0146,76 * 3,medium
+test_0147,32 + 84,easy
+test_0148,15 + 6 * 9,medium
+test_0149,68 * 3,medium
+test_0150,79 * 96 - 31,hard
+test_0151,40 * 7,medium
+test_0152,89 * 2,medium
+test_0153,78 * 5,medium
+test_0154,69 * 80 - 31,hard
+test_0155,29 + 7 * 9,medium
+test_0156,53 * 3,medium
+test_0157,(54 - 41) * 2,hard
+test_0158,19 + 45,easy
+test_0159,56 + 63,easy
+test_0160,13 * 83 - 35,hard
+test_0161,54 + 58,easy
+test_0162,(52 - 50) * 4,hard
+test_0163,46 + 84,easy
+test_0164,26 * 89 - 39,hard
+test_0165,19 + 59,easy
+test_0166,48 + 3 * 4,medium
+test_0167,(27 - 12) * 7,hard
+test_0168,78 + 9 * 9,medium
+test_0169,59 * 7,medium
+test_0170,85 * 98 - 80,hard
+test_0171,(80 - 12) * 6,hard
+test_0172,39 + 7 * 8,medium
+test_0173,75 * 96 - 82,hard
+test_0174,79 - 35,easy
+test_0175,30 * 36 - 31,hard
+test_0176,68 + 3 * 5,medium
+test_0177,(83 - 76) * 7,hard
+test_0178,87 + 3 * 6,medium
+test_0179,91 * 4,medium
+test_0180,65 * 66 - 43,hard
+test_0181,21 + 96,easy
+test_0182,97 - 58,easy
+test_0183,66 * 83 - 18,hard
+test_0184,49 - 13,easy
+test_0185,92 - 39,easy
+test_0186,20 * 3,medium
+test_0187,(27 - 26) * 7,hard
+test_0188,11 + 17,easy
+test_0189,(14 - 14) * 3,hard
+test_0190,74 - 44,easy
+test_0191,52 + 7 * 7,medium
+test_0192,76 + 97,easy
+test_0193,17 * 97 - 79,hard
+test_0194,84 - 68,easy
+test_0195,78 * 87 - 47,hard
+test_0196,48 * 5,medium
+test_0197,62 * 7,medium
+test_0198,35 * 7,medium
+test_0199,65 * 67 - 18,hard
+test_0200,90 + 2 * 4,medium
+test_0201,65 * 80 - 14,hard
+test_0202,62 + 63,easy
+test_0203,69 - 57,easy
+test_0204,38 + 86,easy
+test_0205,(47 - 41) * 4,hard
+test_0206,59 * 79 - 88,hard
+test_0207,34 + 53,easy
+test_0208,15 * 2,medium
+test_0209,80 - 15,easy
+test_0210,32 * 4,medium
+test_0211,81 - 53,easy
+test_0212,(85 - 47) * 2,hard
+test_0213,51 - 26,easy
+test_0214,57 * 9,medium
+test_0215,(95 - 19) * 8,hard
+test_0216,67 * 8,medium
+test_0217,(81 - 48) * 3,hard
+test_0218,66 + 2 * 9,medium
+test_0219,86 + 89,easy
+test_0220,68 - 57,easy
+test_0221,97 - 68,easy
+test_0222,(92 - 69) * 8,hard
+test_0223,50 + 3 * 9,medium
+test_0224,(40 - 16) * 2,hard
+test_0225,54 + 3 * 6,medium
+test_0226,73 + 7 * 9,medium
+test_0227,40 * 4,medium
+test_0228,46 + 3 * 4,medium
+test_0229,25 * 74 - 10,hard
+test_0230,75 * 5,medium
+test_0231,96 - 33,easy
+test_0232,(86 - 24) * 4,hard
+test_0233,36 * 51 - 66,hard
+test_0234,(40 - 14) * 8,hard
+test_0235,30 + 91,easy
+test_0236,60 * 86 - 55,hard
+test_0237,47 - 27,easy
+test_0238,19 * 43 - 12,hard
+test_0239,39 * 47 - 28,hard
+test_0240,15 * 7,medium
+test_0241,(31 - 25) * 8,hard
+test_0242,22 + 65,easy
+test_0243,(25 - 15) * 4,hard
+test_0244,(91 - 68) * 9,hard
+test_0245,34 + 49,easy
+test_0246,23 + 52,easy
+test_0247,75 - 62,easy
+test_0248,20 * 92 - 75,hard
+test_0249,58 + 3 * 5,medium
+test_0250,87 + 7 * 8,medium
+test_0251,45 - 21,easy
+test_0252,23 * 7,medium
+test_0253,94 * 9,medium
+test_0254,87 + 5 * 6,medium
+test_0255,(91 - 61) * 5,hard
+test_0256,31 + 87,easy
+test_0257,87 - 59,easy
+test_0258,10 + 2 * 9,medium
+test_0259,44 + 6 * 9,medium
+test_0260,41 + 47,easy
+test_0261,69 * 6,medium
+test_0262,45 - 15,easy
+test_0263,84 - 78,easy
+test_0264,97 - 28,easy
+test_0265,95 + 6 * 9,medium
+test_0266,58 * 4,medium
+test_0267,66 - 58,easy
+test_0268,43 + 3 * 7,medium
+test_0269,15 * 9,medium
+test_0270,16 + 29,easy
+test_0271,51 + 3 * 9,medium
+test_0272,69 - 67,easy
+test_0273,83 - 12,easy
+test_0274,77 - 14,easy
+test_0275,(36 - 23) * 2,hard
+test_0276,27 * 83 - 86,hard
+test_0277,22 * 42 - 84,hard
+test_0278,87 + 88,easy
+test_0279,(60 - 42) * 5,hard
+test_0280,70 - 41,easy
+test_0281,46 + 95,easy
+test_0282,11 * 3,medium
+test_0283,(84 - 36) * 9,hard
+test_0284,(70 - 65) * 9,hard
+test_0285,30 + 3 * 8,medium
+test_0286,34 * 4,medium
+test_0287,38 + 66,easy
+test_0288,85 - 35,easy
+test_0289,10 + 2 * 6,medium
+test_0290,69 + 85,easy
+test_0291,69 + 2 * 7,medium
+test_0292,92 - 85,easy
+test_0293,79 - 72,easy
+test_0294,78 * 4,medium
+test_0295,99 - 35,easy
+test_0296,38 + 65,easy
+test_0297,15 + 2 * 9,medium
+test_0298,24 + 94,easy
+test_0299,62 - 13,easy
+test_0300,69 - 15,easy
+test_0301,15 * 50 - 69,hard
+test_0302,84 * 92 - 41,hard
+test_0303,65 * 3,medium
+test_0304,(93 - 87) * 7,hard
+test_0305,69 + 3 * 8,medium
+test_0306,92 - 14,easy
+test_0307,98 * 6,medium
+test_0308,(63 - 43) * 4,hard
+test_0309,37 * 99 - 51,hard
+test_0310,16 + 5 * 7,medium
+test_0311,78 * 7,medium
+test_0312,(47 - 12) * 2,hard
+test_0313,36 * 79 - 60,hard
+test_0314,19 * 33 - 86,hard
+test_0315,92 + 3 * 8,medium
+test_0316,52 - 31,easy
+test_0317,39 + 49,easy
+test_0318,97 * 6,medium
+test_0319,10 * 7,medium
+test_0320,(47 - 28) * 3,hard
+test_0321,(57 - 27) * 8,hard
+test_0322,51 + 4 * 9,medium
+test_0323,57 + 2 * 5,medium
+test_0324,69 + 83,easy
+test_0325,14 * 3,medium
+test_0326,49 + 91,easy
+test_0327,66 + 4 * 5,medium
+test_0328,46 + 48,easy
+test_0329,87 - 77,easy
+test_0330,39 * 75 - 42,hard
+test_0331,83 * 3,medium
+test_0332,77 + 3 * 3,medium
+test_0333,40 + 8 * 9,medium
+test_0334,66 * 4,medium
+test_0335,24 + 5 * 9,medium
+test_0336,73 * 3,medium
+test_0337,30 * 2,medium
+test_0338,24 * 9,medium
+test_0339,11 * 52 - 87,hard
+test_0340,18 * 98 - 31,hard
+test_0341,63 - 14,easy
+test_0342,60 + 3 * 9,medium
+test_0343,59 - 17,easy
+test_0344,(84 - 18) * 7,hard
+test_0345,11 + 3 * 9,medium
+test_0346,85 * 99 - 73,hard
+test_0347,(66 - 58) * 7,hard
+test_0348,66 * 5,medium
+test_0349,92 - 23,easy
+test_0350,32 * 7,medium
+test_0351,82 * 9,medium
+test_0352,15 + 85,easy
+test_0353,(60 - 58) * 2,hard
+test_0354,95 - 73,easy
+test_0355,(66 - 46) * 5,hard
+test_0356,21 - 18,easy
+test_0357,34 * 41 - 13,hard
+test_0358,96 * 5,medium
+test_0359,19 * 4,medium
+test_0360,70 - 29,easy
+test_0361,(87 - 66) * 3,hard
+test_0362,11 * 18 - 15,hard
+test_0363,23 + 36,easy
+test_0364,34 - 21,easy
+test_0365,44 + 98,easy
+test_0366,31 + 49,easy
+test_0367,44 + 59,easy
+test_0368,(86 - 44) * 6,hard
+test_0369,14 + 93,easy
+test_0370,41 + 2 * 6,medium
+test_0371,52 * 4,medium
+test_0372,37 + 55,easy
+test_0373,(96 - 18) * 8,hard
+test_0374,51 + 55,easy
+test_0375,92 * 4,medium
+test_0376,98 + 2 * 5,medium
+test_0377,34 + 45,easy
+test_0378,80 - 52,easy
+test_0379,86 - 69,easy
+test_0380,14 * 6,medium
+test_0381,(26 - 23) * 9,hard
+test_0382,76 - 74,easy
+test_0383,16 * 8,medium
+test_0384,78 * 9,medium
+test_0385,27 + 3 * 6,medium
+test_0386,65 * 87 - 10,hard
+test_0387,31 * 58 - 70,hard
+test_0388,91 * 3,medium
+test_0389,(93 - 44) * 5,hard
+test_0390,27 + 6 * 9,medium
+test_0391,44 * 86 - 42,hard
+test_0392,13 * 84 - 37,hard
+test_0393,93 * 7,medium
+test_0394,29 + 35,easy
+test_0395,(81 - 45) * 2,hard
+test_0396,33 * 57 - 59,hard
+test_0397,(91 - 75) * 4,hard
+test_0398,87 * 90 - 17,hard
+test_0399,(95 - 44) * 8,hard
+test_0400,33 + 4 * 5,medium
+test_0401,49 * 86 - 15,hard
+test_0402,24 + 3 * 9,medium
+test_0403,67 - 17,easy
+test_0404,(92 - 31) * 5,hard
+test_0405,36 + 57,easy
+test_0406,95 * 5,medium
+test_0407,(88 - 70) * 6,hard
+test_0408,47 + 92,easy
+test_0409,33 * 6,medium
+test_0410,18 + 45,easy
+test_0411,18 + 98,easy
+test_0412,55 * 99 - 95,hard
+test_0413,52 - 35,easy
+test_0414,(36 - 15) * 3,hard
+test_0415,21 * 32 - 79,hard
+test_0416,11 * 35 - 19,hard
+test_0417,(28 - 20) * 8,hard
+test_0418,(95 - 32) * 2,hard
+test_0419,44 * 98 - 44,hard
+test_0420,92 * 7,medium
+test_0421,48 * 4,medium
+test_0422,94 - 77,easy
+test_0423,17 * 44 - 31,hard
+test_0424,20 + 2 * 6,medium
+test_0425,73 - 42,easy
+test_0426,65 * 85 - 51,hard
+test_0427,74 + 79,easy
+test_0428,74 - 33,easy
+test_0429,14 * 87 - 28,hard
+test_0430,51 * 8,medium
+test_0431,(64 - 62) * 9,hard
+test_0432,66 - 44,easy
+test_0433,24 + 3 * 8,medium
+test_0434,83 - 63,easy
+test_0435,55 + 58,easy
+test_0436,(91 - 81) * 9,hard
+test_0437,57 + 2 * 7,medium
+test_0438,41 * 48 - 52,hard
+test_0439,16 + 70,easy
+test_0440,67 - 54,easy
+test_0441,19 * 8,medium
+test_0442,54 * 77 - 78,hard
+test_0443,(76 - 70) * 4,hard
+test_0444,23 + 2 * 3,medium
+test_0445,94 - 85,easy
+test_0446,32 + 67,easy
+test_0447,36 * 7,medium
+test_0448,50 + 73,easy
+test_0449,25 - 15,easy
+test_0450,63 * 8,medium
+test_0451,(92 - 49) * 5,hard
+test_0452,98 - 22,easy
+test_0453,(74 - 24) * 9,hard
+test_0454,49 + 3 * 4,medium
+test_0455,80 - 60,easy
+test_0456,(48 - 45) * 6,hard
+test_0457,22 * 77 - 69,hard
+test_0458,19 * 6,medium
+test_0459,(88 - 40) * 4,hard
+test_0460,72 * 74 - 63,hard
+test_0461,17 * 8,medium
+test_0462,10 + 71,easy
+test_0463,87 * 5,medium
+test_0464,22 * 46 - 92,hard
+test_0465,98 - 19,easy
+test_0466,62 + 6 * 7,medium
+test_0467,21 * 2,medium
+test_0468,13 + 6 * 6,medium
+test_0469,89 * 4,medium
+test_0470,14 * 7,medium
+test_0471,52 + 5 * 7,medium
+test_0472,(92 - 74) * 8,hard
+test_0473,36 + 5 * 7,medium
+test_0474,26 * 47 - 82,hard
+test_0475,50 * 59 - 51,hard
+test_0476,74 - 20,easy
+test_0477,58 + 60,easy
+test_0478,42 + 73,easy
+test_0479,(97 - 74) * 4,hard
+test_0480,91 * 2,medium
+test_0481,14 * 76 - 97,hard
+test_0482,85 - 40,easy
+test_0483,17 + 6 * 6,medium
+test_0484,79 - 55,easy
+test_0485,78 + 4 * 5,medium
+test_0486,23 * 4,medium
+test_0487,(49 - 16) * 2,hard
+test_0488,(43 - 18) * 6,hard
+test_0489,92 * 5,medium
+test_0490,90 - 45,easy
+test_0491,35 * 72 - 89,hard
+test_0492,34 + 36,easy
+test_0493,65 * 9,medium
+test_0494,53 + 99,easy
+test_0495,(65 - 56) * 7,hard
+test_0496,(54 - 45) * 8,hard
+test_0497,26 + 8 * 9,medium
+test_0498,38 + 58,easy
+test_0499,12 + 2 * 4,medium
+test_0500,17 + 69,easy
+test_0501,21 + 87,easy
+test_0502,59 + 85,easy
+test_0503,84 + 96,easy
+test_0504,62 - 23,easy
+test_0505,65 * 8,medium
+test_0506,(91 - 14) * 7,hard
+test_0507,97 - 36,easy
+test_0508,21 + 69,easy
+test_0509,21 * 4,medium
+test_0510,54 - 19,easy
+test_0511,54 * 4,medium
+test_0512,42 + 3 * 9,medium
+test_0513,25 + 66,easy
+test_0514,(54 - 20) * 3,hard
+test_0515,54 - 28,easy
+test_0516,53 + 2 * 4,medium
+test_0517,(51 - 11) * 8,hard
+test_0518,93 - 30,easy
+test_0519,78 + 2 * 8,medium
+test_0520,99 * 3,medium
+test_0521,35 - 13,easy
+test_0522,42 * 6,medium
+test_0523,(74 - 61) * 9,hard
+test_0524,61 * 4,medium
+test_0525,(29 - 22) * 7,hard
+test_0526,(82 - 56) * 8,hard
+test_0527,11 + 2 * 6,medium
+test_0528,64 + 80,easy
+test_0529,25 * 85 - 29,hard
+test_0530,90 - 89,easy
+test_0531,84 + 98,easy
+test_0532,71 + 3 * 8,medium
+test_0533,25 + 73,easy
+test_0534,23 * 30 - 49,hard
+test_0535,92 - 10,easy
+test_0536,45 + 60,easy
+test_0537,70 * 9,medium
+test_0538,58 * 67 - 61,hard
+test_0539,65 + 7 * 8,medium
+test_0540,(72 - 35) * 3,hard
+test_0541,44 + 46,easy
+test_0542,(84 - 15) * 7,hard
+test_0543,16 * 62 - 44,hard
+test_0544,64 + 7 * 9,medium
+test_0545,44 * 88 - 85,hard
+test_0546,62 + 90,easy
+test_0547,61 + 3 * 6,medium
+test_0548,78 + 8 * 9,medium
+test_0549,30 * 51 - 73,hard
+test_0550,22 * 60 - 42,hard
+test_0551,17 + 71,easy
+test_0552,(58 - 57) * 5,hard
+test_0553,11 + 4 * 5,medium
+test_0554,11 * 63 - 96,hard
+test_0555,71 + 80,easy
+test_0556,49 * 2,medium
+test_0557,98 - 10,easy
+test_0558,33 * 47 - 26,hard
+test_0559,16 + 3 * 9,medium
+test_0560,29 * 75 - 18,hard
+test_0561,37 + 3 * 5,medium
+test_0562,20 * 94 - 33,hard
+test_0563,88 + 2 * 4,medium
+test_0564,64 * 4,medium
+test_0565,57 * 69 - 87,hard
+test_0566,69 + 73,easy
+test_0567,42 + 7 * 8,medium
+test_0568,36 * 84 - 91,hard
+test_0569,(86 - 28) * 7,hard
+test_0570,34 + 68,easy
+test_0571,82 - 38,easy
+test_0572,72 - 50,easy
+test_0573,79 * 80 - 44,hard
+test_0574,84 + 6 * 8,medium
+test_0575,92 + 8 * 8,medium
+test_0576,51 + 2 * 8,medium
+test_0577,11 * 72 - 56,hard
+test_0578,67 + 84,easy
+test_0579,(70 - 18) * 2,hard
+test_0580,56 + 2 * 7,medium
+test_0581,(48 - 26) * 2,hard
+test_0582,99 + 3 * 6,medium
+test_0583,50 * 84 - 50,hard
+test_0584,(35 - 25) * 5,hard
+test_0585,(56 - 18) * 9,hard
+test_0586,17 + 7 * 8,medium
+test_0587,45 + 8 * 9,medium
+test_0588,12 * 56 - 48,hard
+test_0589,(70 - 17) * 5,hard
+test_0590,91 * 95 - 68,hard
+test_0591,22 * 9,medium
+test_0592,67 * 6,medium
+test_0593,50 + 65,easy
+test_0594,(88 - 29) * 7,hard
+test_0595,21 + 3 * 3,medium
+test_0596,38 * 39 - 26,hard
+test_0597,93 - 33,easy
+test_0598,(76 - 18) * 8,hard
+test_0599,(76 - 44) * 6,hard

@@ -1,0 +1,3 @@
+Method,Trainable_Params,Overall_Val_Acc(%),Easy_Acc(%),Medium_Acc(%),Hard_Acc(%),Invalid_Fmt(%),GPU,Peak_VRAM(GiB),Train_Time(s)
+Frozen Base (Zero-shot),0,46.33,94.0,42.0,3.0,0.67,NVIDIA A100-SXM4-40GB,-,0.0
+"GRPO Baseline (r=8, 150 steps)",540672,47.33,96.0,43.0,3.0,0.33,NVIDIA A100-SXM4-40GB,1.183,295.52

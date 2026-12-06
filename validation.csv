@@ -1,0 +1,301 @@
+id,expression,difficulty,answer
+validation_0000,69 - 41,easy,28
+validation_0001,17 * 9,medium,153
+validation_0002,79 - 78,easy,1
+validation_0003,66 * 78 - 26,hard,5122
+validation_0004,50 + 8 * 9,medium,122
+validation_0005,31 + 89,easy,120
+validation_0006,(75 - 23) * 7,hard,364
+validation_0007,25 + 47,easy,72
+validation_0008,22 + 45,easy,67
+validation_0009,39 * 64 - 29,hard,2467
+validation_0010,42 * 7,medium,294
+validation_0011,86 + 5 * 7,medium,121
+validation_0012,24 * 3,medium,72
+validation_0013,49 + 2 * 4,medium,57
+validation_0014,(99 - 42) * 8,hard,456
+validation_0015,45 * 2,medium,90
+validation_0016,15 * 8,medium,120
+validation_0017,46 + 83,easy,129
+validation_0018,(75 - 57) * 5,hard,90
+validation_0019,73 + 3 * 6,medium,91
+validation_0020,72 * 85 - 44,hard,6076
+validation_0021,(89 - 18) * 6,hard,426
+validation_0022,85 + 94,easy,179
+validation_0023,84 - 13,easy,71
+validation_0024,(65 - 19) * 9,hard,414
+validation_0025,22 + 5 * 6,medium,52
+validation_0026,39 + 65,easy,104
+validation_0027,(65 - 33) * 5,hard,160
+validation_0028,92 * 3,medium,276
+validation_0029,75 + 3 * 5,medium,90
+validation_0030,44 + 76,easy,120
+validation_0031,(36 - 15) * 8,hard,168
+validation_0032,(99 - 52) * 7,hard,329
+validation_0033,(93 - 93) * 9,hard,0
+validation_0034,68 + 4 * 8,medium,100
+validation_0035,32 * 2,medium,64
+validation_0036,46 - 38,easy,8
+validation_0037,33 * 9,medium,297
+validation_0038,79 + 87,easy,166
+validation_0039,18 * 75 - 86,hard,1264
+validation_0040,13 * 67 - 84,hard,787
+validation_0041,96 + 3 * 3,medium,105
+validation_0042,16 * 61 - 38,hard,938
+validation_0043,65 + 97,easy,162
+validation_0044,88 * 2,medium,176
+validation_0045,11 * 49 - 65,hard,474
+validation_0046,40 * 95 - 50,hard,3750
+validation_0047,43 * 8,medium,344
+validation_0048,13 * 8,medium,104
+validation_0049,98 + 5 * 9,medium,143
+validation_0050,70 + 5 * 8,medium,110
+validation_0051,47 + 77,easy,124
+validation_0052,57 + 69,easy,126
+validation_0053,40 * 5,medium,200
+validation_0054,26 * 2,medium,52
+validation_0055,(82 - 62) * 8,hard,160
+validation_0056,59 - 15,easy,44
+validation_0057,28 * 7,medium,196
+validation_0058,39 * 6,medium,234
+validation_0059,40 + 3 * 6,medium,58
+validation_0060,44 * 8,medium,352
+validation_0061,(72 - 58) * 5,hard,70
+validation_0062,37 + 99,easy,136
+validation_0063,28 - 18,easy,10
+validation_0064,58 + 2 * 5,medium,68
+validation_0065,63 * 73 - 16,hard,4583
+validation_0066,56 * 78 - 25,hard,4343
+validation_0067,(84 - 11) * 4,hard,292
+validation_0068,27 * 56 - 19,hard,1493
+validation_0069,(66 - 41) * 5,hard,125
+validation_0070,84 - 57,easy,27
+validation_0071,11 * 46 - 93,hard,413
+validation_0072,31 * 9,medium,279
+validation_0073,(77 - 60) * 9,hard,153
+validation_0074,60 - 38,easy,22
+validation_0075,21 * 7,medium,147
+validation_0076,46 - 31,easy,15
+validation_0077,62 - 50,easy,12
+validation_0078,(75 - 54) * 2,hard,42
+validation_0079,12 + 74,easy,86
+validation_0080,16 + 4 * 5,medium,36
+validation_0081,70 - 68,easy,2
+validation_0082,45 - 30,easy,15
+validation_0083,36 * 81 - 62,hard,2854
+validation_0084,45 + 88,easy,133
+validation_0085,17 + 67,easy,84
+validation_0086,40 + 92,easy,132
+validation_0087,28 + 59,easy,87
+validation_0088,65 + 2 * 9,medium,83
+validation_0089,97 - 40,easy,57
+validation_0090,(90 - 36) * 8,hard,432
+validation_0091,43 - 39,easy,4
+validation_0092,90 + 3 * 9,medium,117
+validation_0093,15 + 37,easy,52
+validation_0094,31 + 54,easy,85
+validation_0095,57 * 79 - 22,hard,4481
+validation_0096,57 + 95,easy,152
+validation_0097,30 * 37 - 71,hard,1039
+validation_0098,31 + 48,easy,79
+validation_0099,87 + 94,easy,181
+validation_0100,45 * 4,medium,180
+validation_0101,39 + 80,easy,119
+validation_0102,52 + 6 * 8,medium,100
+validation_0103,72 + 3 * 7,medium,93
+validation_0104,(86 - 29) * 8,hard,456
+validation_0105,79 * 9,medium,711
+validation_0106,21 * 62 - 88,hard,1214
+validation_0107,(53 - 34) * 8,hard,152
+validation_0108,78 * 97 - 68,hard,7498
+validation_0109,(65 - 38) * 5,hard,135
+validation_0110,83 - 81,easy,2
+validation_0111,11 * 34 - 27,hard,347
+validation_0112,(65 - 20) * 2,hard,90
+validation_0113,(44 - 10) * 6,hard,204
+validation_0114,(65 - 45) * 8,hard,160
+validation_0115,49 + 75,easy,124
+validation_0116,68 + 2 * 5,medium,78
+validation_0117,94 + 3 * 7,medium,115
+validation_0118,51 + 5 * 8,medium,91
+validation_0119,(67 - 45) * 8,hard,176
+validation_0120,13 * 35 - 31,hard,424
+validation_0121,33 + 42,easy,75
+validation_0122,38 * 8,medium,304
+validation_0123,35 * 9,medium,315
+validation_0124,(48 - 14) * 7,hard,238
+validation_0125,71 - 47,easy,24
+validation_0126,35 * 92 - 56,hard,3164
+validation_0127,61 * 68 - 36,hard,4112
+validation_0128,11 - 11,easy,0
+validation_0129,34 + 86,easy,120
+validation_0130,83 * 98 - 18,hard,8116
+validation_0131,35 * 44 - 34,hard,1506
+validation_0132,85 + 86,easy,171
+validation_0133,66 * 3,medium,198
+validation_0134,69 + 74,easy,143
+validation_0135,73 * 9,medium,657
+validation_0136,38 * 7,medium,266
+validation_0137,36 * 82 - 50,hard,2902
+validation_0138,81 * 5,medium,405
+validation_0139,40 + 4 * 9,medium,76
+validation_0140,76 - 37,easy,39
+validation_0141,67 * 78 - 39,hard,5187
+validation_0142,59 * 6,medium,354
+validation_0143,33 * 75 - 88,hard,2387
+validation_0144,(99 - 62) * 3,hard,111
+validation_0145,50 + 2 * 2,medium,54
+validation_0146,90 * 8,medium,720
+validation_0147,77 + 5 * 6,medium,107
+validation_0148,31 + 91,easy,122
+validation_0149,80 + 6 * 9,medium,134
+validation_0150,(88 - 42) * 8,hard,368
+validation_0151,71 + 9 * 9,medium,152
+validation_0152,49 + 95,easy,144
+validation_0153,27 + 5 * 6,medium,57
+validation_0154,49 * 50 - 73,hard,2377
+validation_0155,35 * 66 - 69,hard,2241
+validation_0156,31 * 67 - 32,hard,2045
+validation_0157,47 * 76 - 57,hard,3515
+validation_0158,81 + 9 * 9,medium,162
+validation_0159,81 + 6 * 8,medium,129
+validation_0160,19 * 31 - 69,hard,520
+validation_0161,59 * 80 - 82,hard,4638
+validation_0162,(88 - 58) * 8,hard,240
+validation_0163,25 * 6,medium,150
+validation_0164,54 - 10,easy,44
+validation_0165,61 + 2 * 4,medium,69
+validation_0166,30 + 98,easy,128
+validation_0167,45 * 3,medium,135
+validation_0168,87 - 32,easy,55
+validation_0169,81 - 34,easy,47
+validation_0170,(62 - 13) * 7,hard,343
+validation_0171,58 + 67,easy,125
+validation_0172,34 * 7,medium,238
+validation_0173,15 + 56,easy,71
+validation_0174,11 + 4 * 9,medium,47
+validation_0175,91 * 7,medium,637
+validation_0176,52 + 2 * 7,medium,66
+validation_0177,49 + 6 * 8,medium,97
+validation_0178,17 + 5 * 8,medium,57
+validation_0179,(25 - 19) * 6,hard,36
+validation_0180,73 - 28,easy,45
+validation_0181,65 - 41,easy,24
+validation_0182,61 - 18,easy,43
+validation_0183,57 + 4 * 8,medium,89
+validation_0184,43 + 78,easy,121
+validation_0185,48 - 16,easy,32
+validation_0186,(79 - 42) * 6,hard,222
+validation_0187,32 + 7 * 8,medium,88
+validation_0188,78 * 88 - 27,hard,6837
+validation_0189,76 - 73,easy,3
+validation_0190,17 * 5,medium,85
+validation_0191,56 * 9,medium,504
+validation_0192,10 + 33,easy,43
+validation_0193,(62 - 36) * 2,hard,52
+validation_0194,36 + 2 * 8,medium,52
+validation_0195,79 * 97 - 43,hard,7620
+validation_0196,(86 - 86) * 6,hard,0
+validation_0197,31 + 6 * 9,medium,85
+validation_0198,(66 - 30) * 7,hard,252
+validation_0199,37 * 3,medium,111
+validation_0200,75 - 67,easy,8
+validation_0201,(51 - 50) * 7,hard,7
+validation_0202,14 * 4,medium,56
+validation_0203,79 - 32,easy,47
+validation_0204,(52 - 25) * 7,hard,189
+validation_0205,81 * 3,medium,243
+validation_0206,69 - 50,easy,19
+validation_0207,(56 - 26) * 5,hard,150
+validation_0208,42 * 66 - 35,hard,2737
+validation_0209,18 * 25 - 60,hard,390
+validation_0210,64 - 44,easy,20
+validation_0211,48 * 64 - 67,hard,3005
+validation_0212,47 * 70 - 90,hard,3200
+validation_0213,61 - 31,easy,30
+validation_0214,59 - 54,easy,5
+validation_0215,(44 - 17) * 9,hard,243
+validation_0216,(38 - 23) * 6,hard,90
+validation_0217,(21 - 11) * 5,hard,50
+validation_0218,55 + 5 * 6,medium,85
+validation_0219,82 + 4 * 7,medium,110
+validation_0220,29 - 15,easy,14
+validation_0221,28 * 76 - 76,hard,2052
+validation_0222,21 + 5 * 6,medium,51
+validation_0223,92 - 45,easy,47
+validation_0224,56 + 5 * 9,medium,101
+validation_0225,88 - 85,easy,3
+validation_0226,(79 - 39) * 6,hard,240
+validation_0227,17 * 74 - 81,hard,1177
+validation_0228,(53 - 13) * 9,hard,360
+validation_0229,96 - 91,easy,5
+validation_0230,12 + 58,easy,70
+validation_0231,(84 - 50) * 4,hard,136
+validation_0232,14 + 33,easy,47
+validation_0233,(81 - 45) * 9,hard,324
+validation_0234,15 * 15 - 63,hard,162
+validation_0235,26 * 86 - 69,hard,2167
+validation_0236,45 - 40,easy,5
+validation_0237,15 + 68,easy,83
+validation_0238,29 * 52 - 43,hard,1465
+validation_0239,26 * 4,medium,104
+validation_0240,27 + 65,easy,92
+validation_0241,(81 - 62) * 2,hard,38
+validation_0242,47 * 3,medium,141
+validation_0243,40 + 71,easy,111
+validation_0244,28 * 46 - 56,hard,1232
+validation_0245,26 + 81,easy,107
+validation_0246,65 - 49,easy,16
+validation_0247,10 * 85 - 92,hard,758
+validation_0248,70 * 87 - 34,hard,6056
+validation_0249,(72 - 41) * 5,hard,155
+validation_0250,28 - 16,easy,12
+validation_0251,60 - 40,easy,20
+validation_0252,90 - 80,easy,10
+validation_0253,32 + 4 * 7,medium,60
+validation_0254,24 - 17,easy,7
+validation_0255,17 - 10,easy,7
+validation_0256,36 * 8,medium,288
+validation_0257,29 + 49,easy,78
+validation_0258,49 + 96,easy,145
+validation_0259,(73 - 30) * 7,hard,301
+validation_0260,56 * 6,medium,336
+validation_0261,35 + 4 * 9,medium,71
+validation_0262,37 - 29,easy,8
+validation_0263,40 * 93 - 15,hard,3705
+validation_0264,83 + 3 * 9,medium,110
+validation_0265,(41 - 19) * 5,hard,110
+validation_0266,27 * 7,medium,189
+validation_0267,84 - 61,easy,23
+validation_0268,27 * 71 - 58,hard,1859
+validation_0269,(68 - 15) * 5,hard,265
+validation_0270,29 + 56,easy,85
+validation_0271,31 + 86,easy,117
+validation_0272,(66 - 26) * 8,hard,320
+validation_0273,25 + 3 * 4,medium,37
+validation_0274,11 + 88,easy,99
+validation_0275,53 + 3 * 4,medium,65
+validation_0276,10 * 4,medium,40
+validation_0277,(67 - 57) * 8,hard,80
+validation_0278,61 + 3 * 4,medium,73
+validation_0279,59 * 72 - 55,hard,4193
+validation_0280,57 + 3 * 3,medium,66
+validation_0281,44 - 31,easy,13
+validation_0282,90 - 19,easy,71
+validation_0283,52 + 86,easy,138
+validation_0284,44 + 3 * 8,medium,68
+validation_0285,21 + 93,easy,114
+validation_0286,65 * 85 - 10,hard,5515
+validation_0287,42 * 4,medium,168
+validation_0288,83 * 2,medium,166
+validation_0289,16 * 6,medium,96
+validation_0290,87 + 4 * 5,medium,107
+validation_0291,36 * 4,medium,144
+validation_0292,73 - 61,easy,12
+validation_0293,53 * 2,medium,106
+validation_0294,11 + 35,easy,46
+validation_0295,94 * 2,medium,188
+validation_0296,58 - 13,easy,45
+validation_0297,83 - 65,easy,18
+validation_0298,72 * 6,medium,432
+validation_0299,69 + 75,easy,144

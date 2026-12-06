@@ -1,0 +1,24 @@
+{
+  "trainable_parameters": 964608,
+  "lora_r": 2,
+  "lora_alpha": 16,
+  "target_modules": [
+    "q_proj",
+    "v_proj",
+    "gate_proj",
+    "up_proj",
+    "down_proj"
+  ],
+  "sft_epochs": 1,
+  "grpo_total_steps": 540,
+  "num_generations": 12,
+  "temperature": 1.2,
+  "beta": 0.01,
+  "max_completion_length": 128,
+  "sft_seconds": 48.69,
+  "grpo_seconds": 2136.11,
+  "total_pipeline_seconds": 2184.8,
+  "peak_allocated_gib": 5.22,
+  "gpu": "NVIDIA A100-SXM4-40GB",
+  "seed": 42
+}

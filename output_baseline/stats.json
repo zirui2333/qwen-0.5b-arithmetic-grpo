@@ -1,0 +1,15 @@
+{
+  "trainable_parameters": 540672,
+  "lora_r": 8,
+  "lora_alpha": 16,
+  "target_modules": [
+    "q_proj",
+    "v_proj"
+  ],
+  "steps": 150,
+  "lr": 2e-05,
+  "seconds": 295.52,
+  "peak_allocated_gib": 1.183,
+  "gpu": "NVIDIA A100-SXM4-40GB",
+  "seed": 42
+}
