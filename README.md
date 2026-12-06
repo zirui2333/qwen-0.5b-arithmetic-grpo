@@ -74,14 +74,14 @@ Small language models (0.5B parameters) struggle with multi-step integer arithme
 └── output_v3/                             # Iteration 3 summary CSVs, error forensics JSONLs, plots, and submission_v3.csv
 
 
-## 5. Quickstart: Environment & Reproducibility
+# 5. Quickstart: Environment & Reproducibility
 
-### Environment Setup
+## Environment Setup
 ```bash
 pip install torch transformers peft trl datasets accelerate pandas numpy matplotlib seaborn
 ```
 
-### Reproducing Training & Evaluation
+## Reproducing Training & Evaluation
 ```bash
 # Iteration 1: Baseline GRPO
 python run_baseline_hpc.py
