@@ -72,7 +72,7 @@ Small language models (0.5B parameters) struggle with multi-step integer arithme
 ├── output_baseline/                       # Iteration 1 metrics, plots, and validation logs
 ├── output_advanced/                       # Iteration 2 metrics, plots, and validation logs
 └── output_v3/                             # Iteration 3 summary CSVs, error forensics JSONLs, plots, and submission_v3.csv
-
+```
 
 # 5. Quickstart: Environment & Reproducibility
 
